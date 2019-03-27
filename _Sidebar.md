@@ -5,7 +5,7 @@
     2. (Bla)
     3. (Bla)
 3. [Implementierung](Implementierung)
-    1. [DB Migration](Datenbank Migration)
+    1. [Datenbank Migration](DB Migration)
     2. [Verknüpfung Projekte mit Modulen](Verknüpfung Projekte mit Modulen)
         1. [Importieren von Moduldaten (Project-Service)](Importieren von Moduldaten (Project-Service))
         2. [Projekt mit Modulen verknüpfen (Web-Client)](Projekt mit Modulen verknüpfen (Web-Client))
