@@ -31,7 +31,7 @@ Die folgenden Codezeilen in properties aktivieren (Sind als Kommentar vorhanden)
 ```
 pring.jpa.properties.javax.persistence.schema-generation.create-source=metadata
 spring.jpa.properties.javax.persistence.schema-generation.scripts.action=update
-spring.jpa. properties.javax.persistence.schema-generation.scripts.create-target=update.sql
+spring.jpa.properties.javax.persistence.schema-generation.scripts.create-target=update.sql
 ``` 
 Anschließend die Anwendung starten. Dadurch wird die Datei update.sql im root Verzeichnis des Projektes erzeugt. Diese kann als Ausgangsbasis für das Updateskript verwendet werden. Es ist empfehlenswert, mindestens die Datei zu öffnen und die Sinnhaftigkeit der Änderungen zu prüfen. Für komplexere Änderungen an der Datenbank ist es notwendig, die Skripte manuell zu schreiben.
 
