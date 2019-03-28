@@ -10,24 +10,22 @@
 </dependency>
 ```
 ### Properties bearbeiten
+Das Datenbank Schema muss für Flyway expliziet gesetzt werden.
 ```
-#Flyway
-spring.flyway.locations=classpath:/migration
-spring.flyway.url= jdbc:postgresql://localhost:9080/flyway
-spring.flyway.schemas=flyway
-spring.flyway.user=user
-spring.flyway.password=password
+#Flyway (prod)
+spring.flyway.schemas=project-db
 
 ```
 Von Create auf Validate umstellen, damit keine automatischen Updates von Hibernate ausgeführt werden und sichergestellt ist, dass die Datenbank zum Model passt
 ```
 spring.jpa.hibernate.ddl-auto=validate
 ```
-### Unter resources den Ordner migration anlegen
+### Unter resources den Ordner db/migration anlegen
 
 ## Anleitung:
 ### Skript erstellen
-Die folgenden Codezeilen in properties aktivieren (Sind als Kommentar vorhanden)
+Um ein Updatescript zu generieren, kann die Konfiguraiton db-migration verwendet werden. Diese verwendet im Gegensatz zur local Konfiguration eine Postgres-DB und kein H2. Dadurch können auch Update-Skripte erstellt werden. Im Projektverzeichnis liegt ein entsprechendes docker-compose file für die Postgres-DB.
+Durch folgende Ergänzung in application-db-migration.properties wird bei jedem Start der Anwendung ein Updatescript erzeugt.
 ```
 pring.jpa.properties.javax.persistence.schema-generation.create-source=metadata
 spring.jpa.properties.javax.persistence.schema-generation.scripts.action=update
