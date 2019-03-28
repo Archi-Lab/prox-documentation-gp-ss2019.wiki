@@ -8,7 +8,7 @@ Valid Redirect URIs:
 https://gpdevclient.archi-lab.io/*  
 https://gpdev.archi-lab.io/*  
 Web Origins:  
-https://gpdev.archi-lab.io/
+https://gpdev.archi-lab.io/  
 https://gpdevclient.archi-lab.io  
 
 - "project-service"
