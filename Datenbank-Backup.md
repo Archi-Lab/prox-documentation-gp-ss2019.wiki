@@ -5,5 +5,8 @@
 
 ## 2. Postgres Backup  
 
+`docker exec -t {container_name} pg_dumpall -c -U {postgres_user} > dump.sql`  
+`docker exec -t flyway-demo_project-db_1 pg_dumpall -c -U user > dump.sql`  
+
 
 # Datenbank wiederherstellen
