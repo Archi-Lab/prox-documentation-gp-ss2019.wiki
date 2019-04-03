@@ -12,3 +12,7 @@
 `docker exec -it flyway-demo_project-db_1 psql -U user -d flyway -c "select * from flyway.project"`
 
 # Datenbank wiederherstellen
+
+`{type/cat} {dump_name} | docker exec -i {container_name} psql -U {postgres_user} -d {postgres_db}`
+`type dump.sql | docker exec -i flyway-demo_project-db_1 psql -U user -d flyway`
+`cat dump.sql | docker exec -i flyway-demo_project-db_1 psql -U user -d flyway`
