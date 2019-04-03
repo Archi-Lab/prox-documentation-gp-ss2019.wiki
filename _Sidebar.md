@@ -5,8 +5,8 @@
     2. (Bla)
     3. (Bla)
 3. [Implementierung](Implementierung)
-    1. [Datenbank Migration](DB-Migration)
-    2. [Datenbank Backup](DB-Backup)
+    1. [Datenbank Migration](Datenbank-Migration)
+    2. [Datenbank Backup](Datenbank-Backup)
     3. [Keycloak](Keycloak)
     4. [Verknüpfung Projekte mit Modulen](Verknüpfung-Projekte-mit-Modulen)
        
