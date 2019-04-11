@@ -19,8 +19,8 @@ Nachteil: Der Docker Container muss gestoppt werden, um ein Backup durchführen 
 1) dump.sql Datei wieder in den Container kopieren, z.B. mittels WinSCP
 2) SSH Verbindung herstellen und folgenden Command ausführen:
 `{type/cat} {dump_name} | docker exec -i {container_name} psql -U {postgres_user} -d {postgres_db}`  
-`type dump.sql | docker exec -i ptb_project-db_1 psql -U user -d flyway`  
-`cat dump.sql | docker exec -i ptb_project-db_1 psql -U user -d flyway`  
+`type dump.sql | docker exec -i ptb_project-db_1 psql -U project-service -d flyway`  
+`cat dump.sql | docker exec -i ptb_project-db_1 psql -U project-service -d flyway`  
 
 Anmerkung:
 Sollte es Fehler beim Wiederherstellen der Datenbank geben, ist der Grund dafür, dass noch Verbindungen zur Datenbank offen sind. Um diese zu Beenden, kann folgender Code an den Beginn von dump.sql kopiert werden.
