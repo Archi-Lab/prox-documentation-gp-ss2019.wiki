@@ -23,8 +23,8 @@ Dadurch wird die Datei dump.sql erstellt
 1) dump.sql Datei wieder in den Container kopieren, z.B. mittels WinSCP
 2) SSH Verbindung herstellen und folgenden Command ausführen:
 `{type/cat} {dump_name} | docker exec -i {container_name} psql -U {postgres_user} -d {postgres_db}`  
-`type dump.sql | docker exec -i flyway-demo_project-db_1 psql -U user -d flyway`  
-`cat dump.sql | docker exec -i flyway-demo_project-db_1 psql -U user -d flyway`  
+`type dump.sql | docker exec -i ptb_project-db_1 psql -U user -d flyway`  
+`cat dump.sql | docker exec -i ptb_project-db_1 psql -U user -d flyway`  
 
 ## Manuelles Backup mit pgAdmin
 Voraussetzung: Direkter Datenbankzugriff und pgAdmin  
