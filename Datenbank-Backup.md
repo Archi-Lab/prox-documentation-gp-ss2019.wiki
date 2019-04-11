@@ -12,12 +12,7 @@ Nachteil: Der Docker Container muss gestoppt werden, um ein Backup durchführen 
 1) SSH Verbindung herstellen und folgenden Command ausführen:
 `docker exec -t {container_name} pg_dumpall -c -U {postgres_user} > dump.sql`  
 `docker exec -t ptb_project-db_1 pg_dumpall -c -U project-service > dump.sql`  
-Nur Daten sichern, Schema wird beim Start von Flyway erzeugt:  
-`docker exec -t ptb_project-db_1 pg_dump --data-only  -U project-service -d project-db > dump.sql`  
-Dadurch wird die Datei dump.sql erstellt
 2) Die Datei dump.sql auf ein sicheres Laufwerk kopieren, z.B. mit WinSCP
-
-`docker exec -it flyway-demo_project-db_1 psql -U user -d flyway -c "select * from flyway.project"`
 
 ### Restore
 0) Der Microservice stoppen, der die Datenbank verwendet.
