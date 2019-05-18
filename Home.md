@@ -12,15 +12,29 @@
 
 ### Beschreibung und Zielsetzung
 
-Ziel des Projektes ist es, den vorhandenen Service "Projekt- und Themenbörse" weiterzuentwickeln und ein MVP zu entwickeln, damit der Service offiziel veröffentlicht werden kann.
+Ziel des Projektes ist es, den vorhandenen Service "Projekt- und Themenbörse" weiterzuentwickeln und ein MVP zu entwickeln, damit der Service offiziel verwendet werden kann.
 
-Hierzu soll sind primär die Aspekte Datensicherheit und Authentifizierung zu beachten.
+Hierzu sind auch die Aspekte Datensicherheit und Authentifizierung zu beachten.
 
 
 
 ### Vorgehen
 
-Das Vorgehen verlief ind er Form eines Scrum-Ähnlichen Ansatzes, indem jeweils ein Sprint geplant und durchgeführt wurde.
+Das Vorgehen verlief in der Form eines iterativen Ansatzes, indem jeweils ein Sprint geplant und durchgeführt wurde.
 
 
+
+### Bearbeitete Sprints
+
+[Sprint 1](Sprint1)
+
+[Sprint 2](Sprint1)
+
+[Sprint 3](Sprint1)
+
+
+
+### Übergreifende Desingentscheidungen
+
+[Design Entscheidungen](Design_entscheidungen)
 
