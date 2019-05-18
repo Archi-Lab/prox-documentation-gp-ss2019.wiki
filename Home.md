@@ -22,6 +22,8 @@ Hierzu sind auch die Aspekte Datensicherheit und Authentifizierung zu beachten.
 
 Das Vorgehen verlief in der Form eines iterativen Ansatzes, indem jeweils ein Sprint geplant und durchgeführt wurde.
 
+Das GP hat am 06.03.2019 offiziel gestartet.
+
 
 
 ### Bearbeitete Sprints
