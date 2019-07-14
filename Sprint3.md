@@ -8,7 +8,7 @@ Zeitraum: Von 03.04.2019 bis 12.04.2019
 **1. Einpflegen Daten Westenberger**
 
 **2. Konzept für Dokumentationsstruktur**  
-Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekte, die an Prox beteiligt ist und dabei die folgenden Fragen zu beantworten:
+Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekte, die an Prox beteiligt sind und dabei die folgenden Fragen zu beantworten:
 
 - Lösung für Beschreibung des Projektziels und -kontexts (nur für das aktuelle Projekt)
 - Lösung für übergreifende Architekturentscheidungen (alle Repos betreffend)
