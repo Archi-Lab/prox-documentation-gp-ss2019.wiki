@@ -6,7 +6,7 @@
     2. [Datenbank Backup](Datenbank-Backup)
     3. [Keycloak](Keycloak)
     4. [Verknüpfung Projekte mit Modulen](Verknüpfung-Projekte-mit-Modulen)
-    5. [Angebotene Projekte](Angebotene_Projekte)
+    5. [Angebotene Projekte](Angebotene-Projekte)
 4. Sprints
     1. [Sprint 1](Sprint1)
     2. [Sprint 2](Sprint2)
