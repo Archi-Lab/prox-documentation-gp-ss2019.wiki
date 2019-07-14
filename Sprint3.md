@@ -53,11 +53,9 @@ Ergebnis: [Prox](https://prox.archi-lab.io)
 
 
 **10. Impressum**
-
 **11. Datenschutzerklärung**
 
 **12. Direkte Ansprache für die Studierenden, wie ein "los geht's" Link**
-
 **13. Direkte Ansprache für die Dozenten, als "los geht's" Link**
 
 **14. Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen**
