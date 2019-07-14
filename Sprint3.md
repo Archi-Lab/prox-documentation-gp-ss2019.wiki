@@ -17,7 +17,7 @@ Ergebnis: [Prox Wiki Konzept](https://github.com/Archi-Lab/prox-documentation/wi
 
 **2. Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?**
 
-**3. Einpflegen Daten Westenberger**
+**3. Einpflegen PP, BA, MA Bente und Westenberger**
 
 ### Projekt Service:
 
