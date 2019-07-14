@@ -5,9 +5,7 @@ Zeitraum: Von 03.04.2019 bis 12.04.2019
 
 ### Prox Backlog
 
-**1. Einpflegen Daten Westenberger**
-
-**2. Konzept für Dokumentationsstruktur**  
+**1. Konzept für Dokumentationsstruktur**  
 Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekte, die an Prox beteiligt sind und dabei die folgenden Fragen zu beantworten:
 
 - Lösung für Beschreibung des Projektziels und -kontexts (nur für das aktuelle Projekt)
@@ -17,7 +15,9 @@ Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekt
 
 Ergebnis: [Prox Wiki Konzept](https://github.com/Archi-Lab/prox-documentation/wiki/Wiki-Konzept)
 
-**3. Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?**
+**2. Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?**
+
+**3. Einpflegen Daten Westenberger**
 
 ### Projekt Service:
 
