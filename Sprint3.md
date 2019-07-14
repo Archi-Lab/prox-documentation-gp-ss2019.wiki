@@ -15,9 +15,15 @@ Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekt
 
 Ergebnis: [Prox Wiki Konzept](https://github.com/Archi-Lab/prox-documentation/wiki/Wiki-Konzept)
 
-**2. Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?**
+**2. Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?**   
+Um eine Übersicht zu schaffen, welche Informatik Professoren ihre angebotenen Projekte pflegen und damit erste Projekte für Prox zu ermitteln, sollten die Webseiten aller Informatik-Professoren nach angebotenen Projekten durchsucht werden.   
+      
+Ergebnis: [Wer bietet Projekte an](https://github.com/Archi-Lab/prox-documentation-gp-ss2019/wiki/Angebotene-Projekte)
 
-**3. Einpflegen PP, BA, MA Bente und Westenberger**
+**3. Einpflegen PP, BA, MA Bente und Westenberger**   
+Nachdem die Webseiten aller Informatik-Professoren durchsucht wurden, sollten die Projekte der Professoren Bente und Westenberger in Prox eingetragen werden.  
+   
+Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 
 ### Projekt Service:
 
