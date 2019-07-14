@@ -27,9 +27,9 @@ Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 
 ### Projekt Service:
 
-**4. Manuelle Möglichkeit des Datenexports / Datenwiederherstellung**
+**4. Manuelle Möglichkeit des Datenexports / Datenwiederherstellung**   
 
-**5. Import der Module aus Module-Service an neue HOPS-API anpassen**
+**5. Import der Module aus Module-Service an neue HOPS-API anpassen**   
 
 ### Module Service
 
@@ -52,11 +52,11 @@ Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Clien
 Ergebnis: [Prox](https://prox.archi-lab.io)
 
 
-**10. Impressum**
-**11. Datenschutzerklärung**
+**10. Impressum**   
+**11. Datenschutzerklärung**   
 
-**12. Direkte Ansprache für die Studierenden, wie ein "los geht's" Link**
-**13. Direkte Ansprache für die Dozenten, als "los geht's" Link**
+**12. Direkte Ansprache für die Studierenden, wie ein "los geht's" Link**   
+**13. Direkte Ansprache für die Dozenten, als "los geht's" Link**   
 
 **14. Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen**
 
