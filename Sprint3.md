@@ -37,11 +37,20 @@ Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 
 ### Web Client
 
-**7. ProX als Name auf der Webseite einbauen**
+**7. ProX als Name auf der Webseite einbauen**   
+**8. Beschaffen des ProX-Icon**   
+**9. TH Köln Branding hinzufügen**   
+In diesen Aufgaben sollte der Style der Webseite angepasst werden. Dazu musste zuerst an allen Stellen der Titel 'Projekt und Themenbörse' durch Prox ersetzt werden. Anschließend wurde bei der Gruppe desGP-WS19 das Prox Icon angefragt und die Farben der Webseite entsprechend den Farben des Corporate Designs der TH Köln festgelegt.  
+Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Client global definiert:   
+```
+:root {
+  --th-red: #c60c0f;
+  --th-orange: #ea5b0c;
+  --th-purple: #b62584;
+}
+```
+Ergebnis: [Prox](https://prox.archi-lab.io)
 
-**8. Beschaffen des ProX-Icon**
-
-**9. TH Köln Branding hinzufügen**
 
 **10. Impressum**
 
