@@ -1,56 +1,57 @@
 # Sprint 3
-
 Zeitraum: Von 03.04.2019 bis 12.04.2019
 
 ## Issues
 
 ### Prox Backlog
 
-Einpflegen Daten Westenberger
+**1. Einpflegen Daten Westenberger**
 
-Lösung für übergreifende Architekturentscheidungen (alle Repos betreffend)
+**2. Konzept für Dokumentationsstruktur**  
+Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekte, die an Prox beteiligt ist und dabei die folgenden Fragen zu beantworten:
 
-Lösung für Beschreibung des Projektziels und -kontexts (nur für das aktuelle Projekt)
+- Lösung für Beschreibung des Projektziels und -kontexts (nur für das aktuelle Projekt)
+- Lösung für übergreifende Architekturentscheidungen (alle Repos betreffend)
+- Konzept für Service-spezifische Designentscheidungen
+- Lösung: wie ergibt sich ein benotbares Artefakt für das GP daraus?
 
-Konzept für Service-spezifische Designentscheidungen
+Ergebnis: [Prox Wiki Konzept](https://github.com/Archi-Lab/prox-documentation/wiki/Wiki-Konzept)
 
-Lösung: wie ergibt sich ein benotbares Artefakt für das GP daraus?
-
-Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?
+**3. Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?**
 
 ### Projekt Service:
 
-Manuelle Möglichkeit des Datenexports / Datenwiederherstellung
+**4. Manuelle Möglichkeit des Datenexports / Datenwiederherstellung**
 
-Import der Module aus Module-Service an neue HOPS-API anpassen
+**5. Import der Module aus Module-Service an neue HOPS-API anpassen**
 
 ### Module Service
 
-Import von HOPS an das neue API anpassen
+**6. Import von HOPS an das neue API anpassen**
 
 ### Web Client
 
-ProX als Name auf der Webseite einbauen
+**7. ProX als Name auf der Webseite einbauen**
 
-Beschaffen des ProX-Icon
+**8. Beschaffen des ProX-Icon**
 
-TH Köln Branding hinzufügen
+**9. TH Köln Branding hinzufügen**
 
-Impressum
+**10. Impressum**
 
-Datenschutzerklärung
+**11. Datenschutzerklärung**
 
-Direkte Ansprache für die Studierenden, wie ein "los geht's" Link
+**12. Direkte Ansprache für die Studierenden, wie ein "los geht's" Link**
 
-Direkte Ansprache für die Dozenten, als "los geht's" Link
+**13. Direkte Ansprache für die Dozenten, als "los geht's" Link**
 
-Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen
+**14. Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen**
 
 ### Service Discovery
 
-Zugriff via prox.archi-lab.io konfigurieren
+**15. Zugriff via prox.archi-lab.io konfigurieren**
 
 ### Api Gateway
 
-Zugriff via prox.archi-lab.io konfigurieren
+**16. Zugriff via prox.archi-lab.io konfigurieren**
 
