@@ -1,11 +1,12 @@
 # Menu
 1. [Home](Home)
 2. [Zielsetzung](Zielsetzung)
-3. [Implementierung](Implementierung)
+3. Umsetzung
     1. [Datenbank Migration](Datenbank-Migration)
     2. [Datenbank Backup](Datenbank-Backup)
     3. [Keycloak](Keycloak)
     4. [Verknüpfung Projekte mit Modulen](Verknüpfung-Projekte-mit-Modulen)
+    5. [Angebotene Projekte](Angebotene_Projekte)
 4. Sprints
     1. [Sprint 1](Sprint1)
     2. [Sprint 2](Sprint2)
