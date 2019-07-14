@@ -1,6 +1,7 @@
 # Angebotene Projekte
 
-Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?
+Im folgenden wird eine Übersicht aller Informatik-Professoren dargestellt, mit den jeweils angebotenen Projekten (PP, BA, MA).    
+Stand: April 2019    
    
 **Legende:**    
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Keine Projekte bzw. keine Webseite gefunden  
