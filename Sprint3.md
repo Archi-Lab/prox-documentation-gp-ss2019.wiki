@@ -55,6 +55,8 @@ Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io)
 **10. Impressum**   
 **11. Datenschutzerklärung**   
 
+Ergebnis: Die Seiten Kontakt, Impressum, Datenschutzhinweis und Haftungsausschluss wurden erstellt und sind über den Footer von jeder Seite aus erreichbar (https://prox.archi-lab.io)).
+
 **12. Direkte Ansprache für die Studierenden, wie ein "los geht's" Link**   
 **13. Direkte Ansprache für die Dozenten, als "los geht's" Link**   
 
