@@ -1,6 +1,6 @@
 # Sprint 1
 
-Zeitraum: Von 06.03.2019 bis 15.03.2019
+Zeitraum: 06.03.2019 bis 15.03.2019
 
 ## Issues
 Im Folgenden werden alle Issues (Aufgaben) für Sprint 1 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
