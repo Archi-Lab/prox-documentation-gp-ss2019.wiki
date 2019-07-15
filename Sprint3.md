@@ -54,8 +54,9 @@ Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io)
 
 **10. Impressum**   
 **11. Datenschutzerklärung**   
-
-Ergebnis: Die Seiten Kontakt, Impressum, Datenschutzhinweis und Haftungsausschluss wurden erstellt und sind über den Footer von jeder Seite aus erreichbar (https://prox.archi-lab.io)).
+Ziel dieser Aufgaben war es Prox rechtlich abzusichern. Dazu mussten ein Impressum, die Datenschutzerklärung und der Haftungsausschluss erstellt werden. Die Inhalte wurden aus den entsprechenden Seiten von [Archi-Lab](https://www.archi-lab.io/display/public/Impressum), [der Webseite von Professor Bente](https://blogs.gm.fh-koeln.de/bente/impressum/) und der [TH Köln](https://www.th-koeln.de/hochschule/impressum_8159.php) zusammengetragen und mit den gesetzlichen Anforderungen abgeglichen. Zusätzlich wurde noch eine Kontakt-Seite erstellt.   
+   
+Ergebnis: Die Seiten [Kontakt](https://prox.archi-lab.io/contact), [Impressum](https://prox.archi-lab.io/impressum), [Datenschutzerklärung](https://prox.archi-lab.io/data-protection) und [Haftungsausschluss](https://prox.archi-lab.io/liability-notice) wurden erstellt und sind über den Footer von jeder Seite aus erreichbar.
 
 **12. Direkte Ansprache für die Studierenden, wie ein "los geht's" Link**   
 **13. Direkte Ansprache für die Dozenten, als "los geht's" Link**   
