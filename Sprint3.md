@@ -1,5 +1,4 @@
-# Sprint 3
-Zeitraum: Von 03.04.2019 bis 12.04.2019
+Zeitraum: 03.04.2019 bis 12.04.2019
 
 ## Issues
 Im Folgenden werden alle Issues (Aufgaben) für Sprint 3 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
