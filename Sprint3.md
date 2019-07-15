@@ -2,7 +2,9 @@
 Zeitraum: Von 03.04.2019 bis 12.04.2019
 
 ## Issues
-
+Im Folgenden werden alle Issues (Aufgaben) für Sprint 3 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
+Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung benötigt, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten.   
+   
 ### Prox Backlog
 
 **1. Konzept für Dokumentationsstruktur**  
