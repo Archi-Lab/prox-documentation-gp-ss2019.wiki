@@ -96,18 +96,21 @@ WHERE pg_stat_activity.datname = 'project-db' -- ← Name der Datenbank
 ```
 
 ## Bewertung
-Diese Methode ist sehr einfach auszuführen und das Backup (Dump) kann geöffnet werden, um die SQL Commands zu betrachten. Zusätzlich hat sich diese Methode bei der Entwicklung bewährt, um zusätzliche SQL Commands auf der Datenbank ausführen zu können, ohne die Migration mittels Flyway verwenden zu müssen und dadurch konnten einfach Daten in die Datenbank eingetragen werden. Wie auch bei der Sicherung der Docker Volumes kann diese Methode automatisiert werden.        
+Diese Methode ist sehr einfach auszuführen und das Backup (Dump) kann geöffnet werden, um die SQL Commands zu betrachten. Zusätzlich hat sich diese Methode bei der Entwicklung bewährt, um zusätzliche SQL Commands auf der Datenbank ausführen zu können, ohne die Migration mittels Flyway verwenden zu müssen und dadurch konnten einfach Daten in die Datenbank eingetragen werden. Wie auch bei der Sicherung der Docker Volumes kann diese Methode automatisiert werden. Ein weiterer Vorteil besteht darin, dass die SQL Dumps auch mittels FlyWay wiederhergestellt werden können.   
 Der Nachteil dieser Methode besteht darin, dass sie für jeden Datenbanktyp angepasst werden muss. Da aber bei Prox immer nur Postgres Datenbanken verwendet werden, spielt dies keine große Rolle.   
 
 Quelle: [Postgres Dump](https://stackoverflow.com/questions/24718706/backup-restore-a-dockerized-postgresql-database)
 
 # Manuelles Backup mit pgAdmin
-Voraussetzung: Direkter Datenbankzugriff und pgAdmin  
+Der Vollständigkeit halber gibt es noch eine weitere Möglichkeit. Mittels pgAdmin kann auch ein Backup erstellt und wiederhergestellt werden. Dafür ist aber ein direkter Datenbankzugriff und pgAdmin erforderlich.
+ 
 ## Backup
-Rechtsklick auf die Datenbank -> Backup
+Über einen Rechtsklickt auf die Datenbank wird das Menü geöffnet, welches die Möglichkeit zum manuellen Backup bietet.
 ## Restore
-1) neue Datenbank anlegen
-2) Rechtsklick auf die Datenbank -> Restore
+Um das Backup wiederherzustellen, muss zuerst eine neue Datenbank angelegt werden und anschließend kann mittels Rechtsklick auf die Datenbank die Restore Option gewählt werden.
 
+## Bewertung
+Der Vorteil dieser Methode besteht darin, dass dadurch mit nur wenigen Klicks ein Backup erstellt werden kann. Für die Entwicklung mit einer lokalen Datenbank kann diese Methode hilfreich sein.   
+Wenn allerdings ein Backup im Live Betrieb erstellt werden soll, ist diese Methode eher ungeeignet. Zum Einen ist ein direkter Datenbankzugriff erforderlich (was zumindest für uns im GP nicht möglich war) und zum Anderen kann dieses Vorgehen nicht automatisiert werden. 
 
 # Empfehlung
