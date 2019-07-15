@@ -1,6 +1,6 @@
 Um ein manuelles Backup der Postgres Datenbank zu erstellen gibt es mehrere Möglichkeiten, welche im Folgenden vorgestellt werden. Nach Betrachtung der Vor- und Nachteile wird abschließend eine Empfehlung gegeben.   
    
-# 1. Docker Volume Backup  
+# 1. Docker Volume
 Docker verwendet Volumes zur Persistierung von Daten außerhalb der eigentlichen Container. Durch die Speicherung auf dem Host-System bleiben die Daten auch nach Neustart des Containers vorhanden. Um ein Datenbankback zu erstellen, müssen diese Volumes gesichert und wiederhergestellt werden.     
    
 ## Backup
@@ -50,26 +50,37 @@ docker run -it --rm -v module-db-data:/volume -v /tmp:/backup alpine \
 Der Vorteil dieser Methode besteht darin, dass das Vorgehen unabhängig vom Inhalt des Volumes ist, also für alle Datenbanken angewendet werden kann. Zusätzlich kann dieses Vorgehen auch automatisiert werden, um in regelmäßigen Abständen Backups zu erstellen.   
 Der größte Nachteil dieser Methode besteht darin, dass der Docker Container für die Zeit des Backups gestoppt werden muss, was die Funktionalität des Services beeinträchtigen kann. Wenn für das Backup ein geeigneter Zeitpunkt gewählt wird, sollte dies aber für Prox kein großes Problem darstellen.
 
-Source: [Docker](https://docs.docker.com/storage/volumes/#backup-restore-or-migrate-data-volumes)
-# 2. Postgres Backup / Restore  
+Quelle: [Docker Volume](https://docs.docker.com/storage/volumes/#backup-restore-or-migrate-data-volumes)
+
+
+# 2. Postgres SQL Dump
+Eine weitere Möglichkeit besteht darin, ein Backup mittels SQL Dump zu erstellen. Dabei werden Teile oder die gesamte Datenbank (Struktur + Daten) in einer SQL Datei gesichert. 
 
 ## Backup
-1) SSH Verbindung herstellen und folgenden Command ausführen:   
-`docker exec -t {container_name} pg_dumpall -c -U {postgres_user} > dump.sql`  
+Zum Erstellen eines Backups wird der Befehl pg_dumpall direkt im Container ausgeführt:   
+```
+docker exec -t {container_name} pg_dumpall -c -U {postgres_user} > dump.sql
+```   
+In der Datei dump.sql werden alle SQL Commands gespeichert, um die aktuelle Datenbank vollständig wiederherzustellen. Mittels Clean (-c) wird das Skript erweitert, um beim Wiederherstellen alle vorherigen Daten zu löschen. Dadurch muss das Docker Volume nicht gelöscht werden, falls noch alte Daten vorhanden sind. Anschließend wird mittels -U der Benutzer angegeben, welcher das Backup ausführen soll.
+Nachdem das Backup erstellt wurde, sollte dieses an einem geeigneten Ort abgelegt werden, z.B. mittels SCP.     
    
 **Project-Service:**  
-`docker exec -t ptb_project-db_1 pg_dumpall -c -U project-service > project_dump.sql`  
+```
+docker exec -t ptb_project-db_1 pg_dumpall -c -U project-service > project_dump.sql
+```     
 **Module-Service:**   
-`docker exec -t ptb_module-db_1 pg_dumpall -c -U module-service > module_dump.sql`  
-
-2) Die Datei dump.sql auf ein sicheres Laufwerk kopieren, z.B. mit WinSCP
+```
+docker exec -t ptb_module-db_1 pg_dumpall -c -U module-service > module_dump.sql
+```     
 
 ## Restore
-0) Der Microservice stoppen, der die Datenbank verwendet.
-1) dump.sql Datei wieder in den Container kopieren, z.B. mittels WinSCP
-2) SSH Verbindung herstellen und folgenden Command ausführen:
-`{type/cat} {dump_name} | docker exec -i {container_name} psql -U {postgres_user} -d {postgres_db}`  
-   
+Um den SQL Dump wiederherzustellen, muss zuerst der Datenbank Container gestoppt werden, falls dieser noch läuft. Anschließend kann der folgende Befehl ausgeührt werden:
+
+```
+{type/cat} {dump_name} | docker exec -i {container_name} psql -U {postgres_user} -d {postgres_db}
+```  
+Dabei wird das SQL Skript (Dump) direkt auf der Datenbank ausgeührt.   
+
 **Project-Service:**  
 `cat project_dump.sql | docker exec -i ptb_project-db_1 psql -U project-service -d postgres`  
 **Module-Service:**   
@@ -83,6 +94,12 @@ FROM pg_stat_activity
 WHERE pg_stat_activity.datname = 'project-db' -- ← Name der Datenbank
   AND pid <> pg_backend_pid();
 ```
+
+## Bewertung
+Diese Methode ist sehr einfach auszuführen und das Backup (Dump) kann geöffnet werden, um die SQL Commands zu betrachten. Zusätzlich hat sich diese Methode bei der Entwicklung bewährt, um zusätzliche SQL Commands auf der Datenbank ausführen zu können, ohne die Migration mittels Flyway verwenden zu müssen und dadurch konnten einfach Daten in die Datenbank eingetragen werden. Wie auch bei der Sicherung der Docker Volumes kann diese Methode automatisiert werden.        
+Der Nachteil dieser Methode besteht darin, dass sie für jeden Datenbanktyp angepasst werden muss. Da aber bei Prox immer nur Postgres Datenbanken verwendet werden, spielt dies keine große Rolle.   
+
+Quelle: [Postgres Dump](https://stackoverflow.com/questions/24718706/backup-restore-a-dockerized-postgresql-database)
 
 # Manuelles Backup mit pgAdmin
 Voraussetzung: Direkter Datenbankzugriff und pgAdmin  
