@@ -1,5 +1,3 @@
-# Sprint 1
-
 Zeitraum: 06.03.2019 bis 15.03.2019
 
 ## Issues
