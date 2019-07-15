@@ -114,3 +114,6 @@ Der Vorteil dieser Methode besteht darin, dass dadurch mit nur wenigen Klicks ei
 Wenn allerdings ein Backup im Live Betrieb erstellt werden soll, ist diese Methode eher ungeeignet. Zum Einen ist ein direkter Datenbankzugriff erforderlich (was zumindest für uns im GP nicht möglich war) und zum Anderen kann dieses Vorgehen nicht automatisiert werden. 
 
 # Empfehlung
+Die eigentliche Aufgabe war es, die Möglichkeit eines manuellen Backups zu untersuchen, dies ist mittels pgAdmin sehr einfach. Aber ausgehend von der Tatsache, dass das Vorgehen später wahrscheinlich automatisiert werden soll, ist diese Methode nur für die lokale Entwicklung geeignet.   
+Die anderen beiden Methoden lassen sich automatisieren und können beide eingesetzt werden. Der Nachteil, dass die Container während der Sicherung gestoppt werden müssen, spielt bei der Sicherung der Docker Volumes für Prox keine große Rolle. Der Vorteil, dass alle Volumes gleich behandelt werden können, kommt aber auch nicht zum Tragen, da nur Postgres Datenbanken verwendet werden.   
+Wenn es nur um die Sicherung der Datenbanken geht, ist wohl die Methode zur Erstellung des SQL Dumps die Einfachste. Diese hat sich zumindest während der Entwicklung als praktikabel erwiesen. Bei der Recherche handelt es sich dabei auch um die favorisierte Methode.    
