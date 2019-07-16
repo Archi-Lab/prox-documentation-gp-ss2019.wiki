@@ -10,17 +10,23 @@ US-9: Importieren von Modulen so anpassen, dass Studiengang mit importiert wird
 
 US-9: im Project Service Verknüpfung Modul - Studiengang herstellen
 
-US-8: DB-Migrationsstrategie ausarbeiten
-
-US-1: Keycloak Realm konfigurieren
-
-US-8: Attribut "betreuer" auf "supervisor" umbenennen
-
-US-1: Rollen Dozent und Student in Keycloak definieren
-
 US-8: Attribut zu Projekt hinzufügen, z.B. "Betreuer"
 
 US-8: Betreuer-Attribut im Projekt in API / Client anbinden
+
+**US-8: DB-Migrationsstrategie ausarbeiten**   
+Um Datenbankänderungen zu Versionieren und in die Live Version von Prox einspielen zu können, sollte eine Datenbank Migrationsstrategie entwickelt werden. 
+
+Ergebnis: [Datenbank Migration](https://github.com/Archi-Lab/prox-documentation/wiki/Datenbank-Migration)   
+
+**US-8: Attribut "betreuer" auf "supervisor" umbenennen**   
+Um die Datenbankmigration zu testen, sollte mit einem Update der Datenbank das Attribut "betreuer" auf "supervisor" umbenannt werden.
+
+Ergebnis: Attribut wurde umbenannt.
+
+**US-1: Keycloak Realm konfigurieren**   
+**US-1: Rollen Dozent und Student in Keycloak definieren**   
+
 
 ## Module Service
 
