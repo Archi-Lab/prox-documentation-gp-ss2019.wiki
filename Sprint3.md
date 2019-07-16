@@ -1,10 +1,10 @@
 Zeitraum: 03.04.2019 bis 12.04.2019
 
-## Issues
+# Issues
 Im Folgenden werden alle Issues (Aufgaben) für Sprint 3 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
 Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung benötigt, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten.   
    
-### Prox Backlog
+## Prox Backlog
 
 **1. Konzept für Dokumentationsstruktur**  
 Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekte, die an Prox beteiligt sind und dabei die folgenden Fragen zu beantworten:
@@ -26,7 +26,7 @@ Nachdem die Webseiten aller Informatik-Professoren durchsucht wurden, sollten di
    
 Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 
-### Projekt Service:
+## Projekt Service:
 
 **4. Manuelle Möglichkeit des Datenexports / Datenwiederherstellung**   
 Um z. B. bei Systemausfällen vor Datenverlust geschützt zu sein, sollten Möglichkeiten untersucht werden, ein manuelles Backup der Datenbanken durchzuführen.   
@@ -36,11 +36,11 @@ Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documen
 
 **5. Import der Module aus Module-Service an neue HOPS-API anpassen**   
 
-### Module Service
+## Module Service
 
 **6. Import von HOPS an das neue API anpassen**
 
-### Web Client
+## Web Client
 
 **7. ProX als Name auf der Webseite einbauen**   
 **8. Beschaffen des ProX-Icon**   
@@ -68,11 +68,11 @@ Ergebnis: Die Seiten [Kontakt](https://prox.archi-lab.io/contact), [Impressum](h
 
 **14. Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen**
 
-### Service Discovery
+## Service Discovery
 
 **15. Zugriff via prox.archi-lab.io konfigurieren**
 
-### Api Gateway
+## Api Gateway
 
 **16. Zugriff via prox.archi-lab.io konfigurieren**
 
