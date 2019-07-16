@@ -1,10 +1,10 @@
 Zeitraum: 06.03.2019 bis 15.03.2019
 
-## Issues
+# Issues
 Im Folgenden werden alle Issues (Aufgaben) für Sprint 1 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
 Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung benötigt, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten.   
 
-### Projekt Service:
+## Projekt Service:
 
 US-1: REST-Endpoints des Projektservice mit Spring Security absichern
 
@@ -27,11 +27,11 @@ US-1: Keycloak Realm konfigurieren
 
 US-1: Rollen Dozent und Student in Keycloak definieren
 
-### Module Service
+## Module Service
 
 US-2: API um Filteroption für Namen des Moduls erweitern
 
-### Web Client
+## Web Client
 
 US-2: Frontend: Beim Anlegen eines Projekts muss mindestens 1 Modul ausgewählt werden
 
