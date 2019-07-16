@@ -4,10 +4,9 @@
 3. [Zielsetzung](Zielsetzung)
 4. [Vorgehen](Vorgehen)
 5. Umsetzung
-    1. [Datenbank Migration](Datenbank-Migration)
-    2. [Keycloak](Keycloak)
-    3. [Verknüpfung Projekte mit Modulen](Verknüpfung-Projekte-mit-Modulen)
-    4. [Angebotene Projekte](Angebotene-Projekte)
+    1. [Keycloak](Keycloak)
+    2. [Verknüpfung Projekte mit Modulen](Verknüpfung-Projekte-mit-Modulen)
+    3. [Angebotene Projekte](Angebotene-Projekte)
 6. Sprints
     1. [Sprint 1](Sprint1)
     2. [Sprint 2](Sprint2)
