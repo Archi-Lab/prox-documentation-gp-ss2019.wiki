@@ -1,11 +1,12 @@
 # Angebotene Projekte
 
 Im folgenden wird eine Übersicht aller Informatik-Professoren dargestellt, mit den jeweils angebotenen Projekten (PP, BA, MA).    
+   
 Stand: April 2019    
    
 **Legende:**    
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Keine Projekte bzw. keine Webseite gefunden  
-![#ffa500](https://placehold.it/15/ffa500/000000?text=+) = Projekte werden auf der webseite erwähnt  
+![#ffa500](https://placehold.it/15/ffa500/000000?text=+) = Projekte werden auf der Webseite erwähnt  
 ![#76ee00](https://placehold.it/15/76ee00/000000?text=+) = Konkrete Projektangebote auf der Webseite  
   
 | Bewertung | *Name*| *Projekte*| *Webseite*|
