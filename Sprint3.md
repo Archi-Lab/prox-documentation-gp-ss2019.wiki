@@ -29,6 +29,10 @@ Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 ### Projekt Service:
 
 **4. Manuelle Möglichkeit des Datenexports / Datenwiederherstellung**   
+Um z. B. bei Systemausfällen vor Datenverlust geschützt zu sein, sollten Möglichkeiten untersucht werden, ein manuelles Backup der Datenbanken durchzuführen.   
+Dazu wurden verschiedene Methoden untersucht und auf die Anwendbarkeit für Prox hin bewertet.   
+   
+Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documentation/wiki/Manuelles-Datenbank-Backup)   
 
 **5. Import der Module aus Module-Service an neue HOPS-API anpassen**   
 
