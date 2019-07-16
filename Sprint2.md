@@ -1,14 +1,10 @@
 Zeitraum: 20.03.2019 bis 29.03.2019
 
-# Sprint 2
+# Issues
 Im Folgenden werden alle Issues (Aufgaben) für Sprint 2 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
 Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung benötigt, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten.   
 
-##### 
-
-## Issues
-
-### Projekt Service
+## Projekt Service
 
 US-9: Importieren von Modulen so anpassen, dass Studiengang mit importiert wird
 
@@ -26,11 +22,11 @@ US-8: Attribut zu Projekt hinzufügen, z.B. "Betreuer"
 
 US-8: Betreuer-Attribut im Projekt in API / Client anbinden
 
-### Module Service
+## Module Service
 
 US-9: im Module Service Verknüpfung Modul - Studiengang herstellen
 
-### Web Client
+## Web Client
 
 US-7: Edit-Icon, das auf die Bearbeiten-Sicht umschaltet
 
