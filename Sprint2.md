@@ -24,10 +24,6 @@ Um die Datenbankmigration zu testen, sollte mit einem Update der Datenbank das A
 
 Ergebnis: Attribut wurde umbenannt.
 
-**US-1: Keycloak Realm konfigurieren**   
-**US-1: Rollen Dozent und Student in Keycloak definieren**   
-
-
 ## Module Service
 
 **US-9: im Module Service Verknüpfung Modul - Studiengang herstellen**
