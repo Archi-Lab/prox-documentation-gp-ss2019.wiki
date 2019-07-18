@@ -4,6 +4,11 @@ Zeitraum: 06.03.2019 bis 15.03.2019
 Im Folgenden werden alle Issues (Aufgaben) für Sprint 1 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
 Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung benötigt, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten.   
 
+## Prox Backlog
+**US-1: Keycloak Realm konfigurieren**
+
+**US-1: Rollen Dozent und Student in Keycloak definieren**
+
 ## Projekt Service:
 
 **US-1: REST-Endpoints des Projektservice mit Spring Security absichern**
@@ -21,10 +26,6 @@ Jeder darf alle Daten anfragen. Das Bearbeiten, Löschen, Erstellen ist nur dene
 
 **Filtermöglichkeit nach Ersteller implementieren (Backend)**
 
-**US-1: Keycloak Realm konfigurieren**
-
-**US-1: Rollen Dozent und Student in Keycloak definieren**
-
 ## Module Service
 
 **US-2: API um Filteroption für Namen des Moduls erweitern**
@@ -38,8 +39,5 @@ Jeder darf alle Daten anfragen. Das Bearbeiten, Löschen, Erstellen ist nur dene
 **US-1: Filterung nach "Ersteller" in der Projektansicht**
 
 **US-3: Löschen von Projekten im Frontend**
-
-
-**US-1: Angular-Routen mit Keycloak absichern**
 
 
