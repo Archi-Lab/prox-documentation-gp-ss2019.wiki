@@ -1,3 +1,3 @@
 # Vorgehen
 
-3 Sprints
+![Sprints](images/prox_sprints.PNG)
