@@ -8,9 +8,9 @@
     2. [Verknüpfung Projekte mit Modulen](Verknüpfung-Projekte-mit-Modulen)
     3. [Angebotene Projekte](Angebotene-Projekte)
 6. Sprints
-    1. [Sprint 1](Sprint1)
-    2. [Sprint 2](Sprint2)
-    3. [Sprint 3](Sprint3)
+    1. [Sprint 1](Sprint-1)
+    2. [Sprint 2](Sprint-2)
+    3. [Sprint 3](Sprint-3)
 7. [Design Entscheidungen](Design_entscheidungen)
 8. [Services und Respositories](Services_und_Respositories)
 9. [Fazit](Fazit)
