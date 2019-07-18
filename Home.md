@@ -17,6 +17,7 @@ Ziel des Projektes ist es, den vorhandenen Service "Projekt- und Themenbörse" w
 Hierzu sind auch die Aspekte Datensicherheit und Authentifizierung zu beachten.
 
 
+[Zielsetzung](https://github.com/Archi-Lab/prox-documentation-gp-ss2019/wiki/Zielsetzung)
 
 ### Vorgehen
 
