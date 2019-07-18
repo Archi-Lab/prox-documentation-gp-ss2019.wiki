@@ -28,11 +28,11 @@ Das GP hat am 06.03.2019 offiziel gestartet.
 
 ### Bearbeitete Sprints
 
-[Sprint 1](Sprint1)
+[Sprint 1](Sprint-1)
 
-[Sprint 2](Sprint1)
+[Sprint 2](Sprint-2)
 
-[Sprint 3](Sprint1)
+[Sprint 3](Sprint-3)
 
 
 
