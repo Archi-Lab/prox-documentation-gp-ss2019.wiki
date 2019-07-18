@@ -47,7 +47,7 @@ Ergebnis: Attribut wurde umbenannt.
 **US-8: Betreuer-Attribut visualisieren (Textfeld)**
 
 
-**US-1: Angular-Routen mit Keycloak absichern**
+**US-1: Angular-Routen mit Keycloak absichern**   
 **US-1: Anmeldeseite für Webclient im Keycloak konfigurien**   
 **US-1: Logout-Komponente eingebettet in Side-Nav**   
 **US-1: Rolleninfo in Side-Nav**   
