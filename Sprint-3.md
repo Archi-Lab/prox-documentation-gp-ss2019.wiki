@@ -65,6 +65,9 @@ Ergebnis: Die Seiten [Kontakt](https://prox.archi-lab.io/contact), [Impressum](h
 
 **12. Direkte Ansprache für die Studierenden, wie ein "los geht's" Link**   
 **13. Direkte Ansprache für die Dozenten, als "los geht's" Link**   
+Die Startseite sollte neu gestalltet werden, um die primären Nutzergruppen Dozent und Student direkt anzusprechen.   
+   
+Ergebnis: [Direkte Ansprache Dozent und Student](https://github.com/Archi-Lab/prox-web-client/wiki/Startseite)
 
 **14. Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen**
 
