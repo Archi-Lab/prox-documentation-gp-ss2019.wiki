@@ -3,7 +3,7 @@ Zeitraum: 03.04.2019 bis 12.04.2019
 # Issues
 Im Folgenden werden alle Issues (Aufgaben) für Sprint 3 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
 Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung benötigt, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten.   
-   
+
 ## Prox Backlog
 
 **1. Konzept für Dokumentationsstruktur**  
@@ -23,7 +23,7 @@ Ergebnis: [Wer bietet Projekte an](https://github.com/Archi-Lab/prox-documentati
 
 **3. Einpflegen PP, BA, MA Bente und Westenberger**   
 Nachdem die Webseiten aller Informatik-Professoren durchsucht wurden, sollten die Projekte der Professoren Bente und Westenberger in Prox eingetragen werden.  
-   
+
 Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 
 ## Projekt Service:
@@ -31,14 +31,19 @@ Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 **4. Manuelle Möglichkeit des Datenexports / Datenwiederherstellung**   
 Um z. B. bei Systemausfällen vor Datenverlust geschützt zu sein, sollten Möglichkeiten untersucht werden, ein manuelles Backup der Datenbanken durchzuführen.   
 Dazu wurden verschiedene Methoden untersucht und auf die Anwendbarkeit für Prox hin bewertet.   
-   
+
 Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documentation/wiki/Manuelles-Datenbank-Backup)   
 
 **5. Import der Module aus Module-Service an neue HOPS-API anpassen**   
 
+Der Service soll, bezogen auf die Änderungen im modul-service, den Import der daten vom modul-service anpassen.
+
 ## Module Service
 
 **6. Import von HOPS an das neue API anpassen**
+
+Die alte HOPS API wurde abgeschaltet. Die neue API bietet einen direkten Zugriff auf die Tabellen des HOPS. Es sollen die Daten des HOPS analysiert werden, und nur die korrekten Daten importiert werden. Dies beinhaltet auch eine Filterung der Daten, und das Aussortieren alter Daten und nicht benötigter Daten. Es sollen alle Studiengänge importiert werden, sowie alle Module mit einer Beziehung zu einem Studiengang. Weiterhin sollen dabei die Attribute "Name" und "Akademischer Grad" für Studiengänge importiert werden, sowie "Name" und "Bezeichnung" für Module importiert werden. 
+Zusätzlich soll auch die HOPS internen IDs und Zeitstempel mit importiert werden, um damit eine klare Verlinkung zwischen dern Service Daten und den HOPS Daten herzustellen. Diese Daten sind für die Öffentlichkeit nicht sichtbar.
 
 ## Web Client
 
@@ -47,6 +52,7 @@ Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documen
 **9. TH Köln Branding hinzufügen**   
 In diesen Aufgaben sollte der Style der Webseite angepasst werden. Dazu musste zuerst an allen Stellen der Titel 'Projekt und Themenbörse' durch Prox ersetzt werden. Anschließend wurde bei der Gruppe des GP-WS18/19 das Prox Icon angefragt und die Farben der Webseite entsprechend den Farben des Corporate Designs der TH Köln festgelegt.  
 Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Client global definiert:   
+
 ```
 :root {
   --th-red: #c60c0f;
@@ -56,17 +62,16 @@ Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Clien
 ```
 Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io)
 
-
 **10. Impressum**   
 **11. Datenschutzerklärung**   
 Ziel dieser Aufgaben war es Prox rechtlich abzusichern. Dazu mussten ein Impressum, die Datenschutzerklärung und der Haftungsausschluss erstellt werden. Die Inhalte wurden aus den entsprechenden Seiten von [Archi-Lab](https://www.archi-lab.io/display/public/Impressum), [der Webseite von Professor Bente](https://blogs.gm.fh-koeln.de/bente/impressum/) und der [TH Köln](https://www.th-koeln.de/hochschule/impressum_8159.php) zusammengetragen und mit den gesetzlichen Anforderungen abgeglichen. Zusätzlich wurde noch eine Kontakt-Seite erstellt.   
-   
+
 Ergebnis: Die Seiten [Kontakt](https://prox.archi-lab.io/contact), [Impressum](https://prox.archi-lab.io/impressum), [Datenschutzerklärung](https://prox.archi-lab.io/data-protection) und [Haftungsausschluss](https://prox.archi-lab.io/liability-notice) wurden erstellt und sind über den Footer von jeder Seite aus erreichbar.
 
 **12. Direkte Ansprache für die Studierenden, wie ein "los geht's" Link**   
 **13. Direkte Ansprache für die Dozenten, als "los geht's" Link**   
 Die Startseite sollte neu gestalltet werden, um die primären Nutzergruppen Dozent und Student direkt anzusprechen.   
-   
+
 Ergebnis: [Direkte Ansprache Dozent und Student](https://github.com/Archi-Lab/prox-web-client/wiki/Startseite)
 
 **14. Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen**
@@ -75,7 +80,10 @@ Ergebnis: [Direkte Ansprache Dozent und Student](https://github.com/Archi-Lab/pr
 
 **15. Zugriff via prox.archi-lab.io konfigurieren**
 
+Es sollen die Routen für das Backend neu konfiguriert werden. Dabei soll definiert werden, welche URL Adressen zu welchen Service Endpoints weitergeleitet werden sollen. Des Weiteren soll die Cors konfiguration in allen Services angepasst werden.
+
 ## Api Gateway
 
 **16. Zugriff via prox.archi-lab.io konfigurieren**
 
+Es sollen die Routen für das Backend neu konfiguriert werden. Dabei soll definiert werden, welche URL Adressen zu welchen Service Endpoints weitergeleitet werden sollen. Des Weiteren soll die Cors konfiguration in allen Services angepasst werden.

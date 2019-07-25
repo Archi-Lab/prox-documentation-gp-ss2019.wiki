@@ -17,11 +17,19 @@ Ergebnis: [Datenbank Migration](https://github.com/Archi-Lab/prox-documentation/
 
 **US-9: Importieren von Modulen so anpassen, dass Studiengang mit importiert wird**
 
+Die Importfunktion für das Importieren der Moduldaten soll um den Import von Studiengängen erweitert werden. Dabei sollen alle Studiengänge importiert werden, und diesen die zugehörigen Moduldaten hinzugefügt werden, und dies abgespeichert werden.
+
 **US-9: im Project Service Verknüpfung Modul - Studiengang herstellen**
+
+In der StudyCourse Klasse soll eine 1..n Beziehung zu den Modulen erstellt werden.
 
 **US-8: Attribut zu Projekt hinzufügen, z.B. "Betreuer"**
 
+In der Projekt Klasse soll das String-Attribut "Betreuer" hinzugefügt werden. Es wird nicht von diesem Service gesetzt.
+
 **US-8: Betreuer-Attribut im Projekt in API / Client anbinden**
+
+Die Projekt Daten können ausgelesen werden, und in diesen ist das entsprechende Attribut vorhanden. Dieser Taks ist teil von "US-8: Betreuer-Attribut visualisieren (Textfeld)" vom Web-Client.
 
 **US-8: Attribut "betreuer" auf "supervisor" umbenennen**   
 Um die Datenbankmigration zu testen, sollte mit einem Update der Datenbank das Attribut "betreuer" auf "supervisor" umbenannt werden.
@@ -31,6 +39,8 @@ Ergebnis: Attribut wurde umbenannt.
 ## Module Service
 
 **US-9: im Module Service Verknüpfung Modul - Studiengang herstellen**
+
+Im Service soll in der Klasse StudyCourse eine 1..n Beziehung zu Modulen erstellt werden. Diese soll nicht in der Modulklasse existieren.
 
 ## Web Client
 
@@ -49,7 +59,7 @@ Ergebnis: Attribut wurde umbenannt.
 
 **US-1: Angular-Routen mit Keycloak absichern**   
 Der Benutzer soll nur Seiten aufuren können, für die er auch die erforderliche Berechtigung hat. Dazu sollte Keycloak in den Web Client integriert werden.   
-   
+
 Ergebnis: Keycloak-Angular in das Frontend eingebaut und Routen können mittels AppAuthGuard gesichert werden [Keycloak im Web Client](https://github.com/Archi-Lab/prox-web-client/wiki/Keycloak).  
 
 **US-1: Anmeldeseite für Webclient im Keycloak konfigurien**   

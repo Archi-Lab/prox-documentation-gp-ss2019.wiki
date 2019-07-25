@@ -7,7 +7,7 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 ## Prox Backlog
 **US-1: Keycloak Realm konfigurieren**   
 Um sicherzustellen, dass nur berechtigte Personen Projekte bearbeiten können, ist eine Benutzerverwaltung notwendig. Dazu sollte Keycloak konfiguriert werden, um für Prox diese Aufgabe zu übernehmen.   
-   
+
 Ergebnis: [Keycloak](https://github.com/Archi-Lab/prox-documentation/wiki/Keycloak)
 
 **US-1: Rollen Dozent und Student in Keycloak definieren**   
@@ -20,21 +20,36 @@ Ergebnis: Rolle Dozent wurde angelegt. [Anleitung - Benutzer anlegen](https://gi
 **US-1: REST-Endpoints des Projektservice mit Spring Security absichern**
 
 Die REST Endpunkte sollen gesichert werden durch Spring Security und Keycloack.
-Jeder darf alle Daten anfragen. Das Bearbeiten, Löschen, Erstellen ist nur denen erlaubt, welche die Rolle "Dozent" besitzen.
+Jeder darf alle Daten anfragen. Das Bearbeiten, Löschen, Erstellen ist nur denen erlaubt, welche die Rolle "Dozent" besitzen im project-service. Im modul-service darf nur gelesen werden, und niemand darf Bearbeitungen durchführen.  Nur die Ressourcen Endpunkte sind aufrufbar, alle anderen Endpunkte sind für alle blockiert.
 
 **US-2: Zeitstempel-Attribute "erstellt", "geändert am" sowie "Ersteller" im Backend**
 
+Im project-service sollen für Projekte die Zeitstempel-Attribute "erstellt" und "geändert am", sowie  das String-Attribut "Ersteller" für den Namen des Erstellers hinzugefügt werden.
+Das Attribut "erstellt" soll bei der Erstellung eines Projektes automatisch gefüllt werden.
+Das Attribut "geändert am" soll bei der Bearbeitung eines Projektes automatisch gefüllt werden.
+Das Attribut "Ersteller" ist Teil des Datensatzes, welches vom Front End an den Service gesendet wird.
+
 **US-2: Attribute "verfügbar, laufend, abgeschlossen" in PP, BA, MA-Projekten (Backend)**
+
+Ein Projekt soll die Status  "verfügbar, laufend, abgeschlossen" haben können. Hierzu soll ein Projekt ein Status Attribut haben. Dieses Attribut soll die aufgelisteten Werte einnehmen können. Hierzu soll ein enum verwendet werden. Der Wert wird nicht vom diesem Service gesetzt, sondern ist Teil des Erstellens / Updates eines Projektes.
 
 **US-2: Gefiltertes Importieren Moduldaten aus Module-MS**
 
+Der project-service soll Moduldaten vom modul-service importieren und bei sich abspeichern. Dabei sollen nur die benötigten Module für BA MA PP Module importiert werden. Hierfür wird vom modul-service eine Filterfunktion angeboten, die genutzt werden soll.
+
 **US-2: Verknüpfung Projekt <=> 1 .. n Module**
 
+Es soll eine 1..n Beziehung zwischen Projekten und Modulen erstellt werden. Diese Verbindung soll nur in der Projekt-Klasse existieren. Sie soll aufzeigen, auf welche Module sich ein Projekt bezieht.
+
 **Filtermöglichkeit nach Ersteller implementieren (Backend)**
+
+Der project-service soll eine Funktion anbieten, mit der es möglich ist, alle Projekte bezogen auf den Namen des Erstellers zu filtern. Dabei sollen alle Projekte zurück gegeben werden, in denen der gesuchte String im Ersteller Namen "enthalten" ist.
 
 ## Module Service
 
 **US-2: API um Filteroption für Namen des Moduls erweitern**
+
+Der Service soll eine Funktion anbieten, mit der alle Module bezogen auf deren Namen gefiltert wernde können. Der gesuchte Name soll im Modulnamen enthalten sein, und die Suche soll Case insensitive sein.
 
 ## Web Client
 
