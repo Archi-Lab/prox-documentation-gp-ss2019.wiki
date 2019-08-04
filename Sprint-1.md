@@ -33,13 +33,19 @@ Das Attribut "Ersteller" ist Teil des Datensatzes, welches vom Front End an den 
 
 Ein Projekt soll die Status  "verfügbar, laufend, abgeschlossen" haben können. Hierzu soll ein Projekt ein Status Attribut haben. Dieses Attribut soll die aufgelisteten Werte einnehmen können. Hierzu soll ein enum verwendet werden. Der Wert wird nicht vom diesem Service gesetzt, sondern ist Teil des Erstellens / Updates eines Projektes.
 
+Ergebnis: [Umbenannte Attribute](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
+
 **US-2: Gefiltertes Importieren Moduldaten aus Module-MS**
 
 Der project-service soll Moduldaten vom modul-service importieren und bei sich abspeichern. Dabei sollen nur die benötigten Module für BA MA PP Module importiert werden. Hierfür wird vom modul-service eine Filterfunktion angeboten, die genutzt werden soll.
 
+Ergebnis: [Import der Moduldaten](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
+
 **US-2: Verknüpfung Projekt <=> 1 .. n Module**
 
 Es soll eine 1..n Beziehung zwischen Projekten und Modulen erstellt werden. Diese Verbindung soll nur in der Projekt-Klasse existieren. Sie soll aufzeigen, auf welche Module sich ein Projekt bezieht.
+
+Ergebnis: [Verknüpfen Projekt mit Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
 
 **Filtermöglichkeit nach Ersteller implementieren (Backend)**
 
