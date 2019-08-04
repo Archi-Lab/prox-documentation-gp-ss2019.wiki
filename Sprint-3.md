@@ -101,14 +101,20 @@ Ergebnis: [Direkte Ansprache Dozent und Student](https://github.com/Archi-Lab/pr
 
 **10. Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen**
 
+- Issue: [Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen](https://github.com/archi-lab/prox-web-client/issues/20) 
+
 ## Service Discovery
 
 **11. Zugriff via prox.archi-lab.io konfigurieren**
 
 Es sollen die Routen für das Backend neu konfiguriert werden. Dabei soll definiert werden, welche URL Adressen zu welchen Service Endpoints weitergeleitet werden sollen. Des Weiteren soll die Cors konfiguration in allen Services angepasst werden.
 
+- Issue: [Zugriff via prox.archi-lab.io konfigurieren](https://github.com/archi-lab/prox-service-discovery/issues/1) 
+
 ## Api Gateway
 
 **12. Zugriff via prox.archi-lab.io konfigurieren**
 
 Es sollen die Routen für das Backend neu konfiguriert werden. Dabei soll definiert werden, welche URL Adressen zu welchen Service Endpoints weitergeleitet werden sollen. Des Weiteren soll die Cors konfiguration in allen Services angepasst werden.
+
+- Issue: [Zugriff via prox.archi-lab.io konfigurieren](https://github.com/archi-lab/prox-api-gateway/issues/1) 
