@@ -22,12 +22,16 @@ Ergebnis: Rolle Dozent wurde angelegt. [Anleitung - Benutzer anlegen](https://gi
 Die REST Endpunkte sollen gesichert werden durch Spring Security und Keycloack.
 Jeder darf alle Daten anfragen. Das Bearbeiten, Löschen, Erstellen ist nur denen erlaubt, welche die Rolle "Dozent" besitzen im project-service. Im modul-service darf nur gelesen werden, und niemand darf Bearbeitungen durchführen.  Nur die Ressourcen Endpunkte sind aufrufbar, alle anderen Endpunkte sind für alle blockiert.
 
+Ergebnis:  [Gesicherte Routen](https://github.com/Archi-Lab/prox-project-service/wiki/Berchtigungen)
+
 **US-2: Zeitstempel-Attribute "erstellt", "geändert am" sowie "Ersteller" im Backend**
 
 Im project-service sollen für Projekte die Zeitstempel-Attribute "erstellt" und "geändert am", sowie  das String-Attribut "Ersteller" für den Namen des Erstellers hinzugefügt werden.
 Das Attribut "erstellt" soll bei der Erstellung eines Projektes automatisch gefüllt werden.
 Das Attribut "geändert am" soll bei der Bearbeitung eines Projektes automatisch gefüllt werden.
 Das Attribut "Ersteller" ist Teil des Datensatzes, welches vom Front End an den Service gesendet wird.
+
+Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
 
 **US-2: Attribute "verfügbar, laufend, abgeschlossen" in PP, BA, MA-Projekten (Backend)**
 
@@ -51,11 +55,15 @@ Ergebnis: [Verknüpfen von Projekten mit Modulen](https://github.com/Archi-Lab/p
 
 Der project-service soll eine Funktion anbieten, mit der es möglich ist, alle Projekte bezogen auf den Namen des Erstellers zu filtern. Dabei sollen alle Projekte zurück gegeben werden, in denen der gesuchte String im Ersteller Namen "enthalten" ist.
 
+Ergebnis:  [Filterfunktionen](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen#Project) 
+
 ## Module Service
 
 **US-2: API um Filteroption für Namen des Moduls erweitern**
 
 Der Service soll eine Funktion anbieten, mit der alle Module bezogen auf deren Namen gefiltert wernde können. Der gesuchte Name soll im Modulnamen enthalten sein, und die Suche soll Case insensitive sein.
+
+Ergebnis:  [Filterfunktionen](https://github.com/Archi-Lab/prox-module-service/wiki/Ressourcen) 
 
 ## Web Client
 
