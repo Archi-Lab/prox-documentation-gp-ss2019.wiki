@@ -16,19 +16,21 @@ Ergebnis: [Datenbank Migration](https://github.com/Archi-Lab/prox-documentation/
 ## Projekt Service
 
 **US-9: Importieren von Modulen so anpassen, dass Studiengang mit importiert wird**
-
 Die Importfunktion für das Importieren der Moduldaten soll um den Import von Studiengängen erweitert werden. Dabei sollen alle Studiengänge importiert werden, und diesen die zugehörigen Moduldaten hinzugefügt werden, und dies abgespeichert werden.
 
-**US-9: im Project Service Verknüpfung Modul - Studiengang herstellen**
+Ergebnis: [Import Studiengänge mitsamt Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)  
 
+**US-9: Im Project Service Verknüpfung Modul - Studiengang herstellen**
 In der StudyCourse Klasse soll eine 1..n Beziehung zu den Modulen erstellt werden.
 
-**US-8: Attribut zu Projekt hinzufügen, z.B. "Betreuer"**
+Ergebnis: [Studiengänge im Projekt-Service](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)  
 
+**US-8: Attribut zu Projekt hinzufügen, z.B. "Betreuer"**
 In der Projekt Klasse soll das String-Attribut "Betreuer" hinzugefügt werden. Es wird nicht von diesem Service gesetzt.
 
-**US-8: Betreuer-Attribut im Projekt in API / Client anbinden**
+Ergebnis: Attribut hinzugefügt. 
 
+**US-8: Betreuer-Attribut im Projekt in API / Client anbinden**
 Die Projekt Daten können ausgelesen werden, und in diesen ist das entsprechende Attribut vorhanden. Dieser Taks ist teil von "US-8: Betreuer-Attribut visualisieren (Textfeld)" vom Web-Client.
 
 **US-8: Attribut "betreuer" auf "supervisor" umbenennen**   
@@ -39,22 +41,30 @@ Ergebnis: Attribut wurde umbenannt.
 ## Module Service
 
 **US-9: im Module Service Verknüpfung Modul - Studiengang herstellen**
-
 Im Service soll in der Klasse StudyCourse eine 1..n Beziehung zu Modulen erstellt werden. Diese soll nicht in der Modulklasse existieren.
 
 ## Web Client
+**US-7: Mülltonnen-Icon statt "-"**
+Es sollte das Icon geändert werden, welches dafür genutzt wird, ein Projekt zu löschen.
+
+Ergebnis: Icon geändert.
 
 **US-7: Edit-Icon, das auf die Bearbeiten-Sicht umschaltet**
-
-**US-7: Mülltonnen-Icon statt "-"**
-
 **US-7: Projekt-Hinzufügen-Komponenten kann Editieren & Speichern**
+Projekt-Hinzufügen-Komponenten soll ab sofort auch editieren können. Ein Edit-Icon in der Projektübersicht soll einen Editiermodus einleiten.
+
+Ergebnis: [Verwalten von Projekten](https://github.com/Archi-Lab/prox-web-client/wiki/Verwalten-von-Projekten)  
 
 **US-9: Visualisierungskonzept für Modulauswahl mit eindeutigem Studiengang**
-
 **US-9: Implementieren der Modulauswahl mit eindeutigem Studiengang**
+Zuerst sollte ein neues Visualisierungskonzept für die Modulauswahl erarbeitet werden. Anschließend musste dieses implementiert werden.
+
+Ergebnis: [Visualisierungskonzept für Modulauswahl](https://github.com/Archi-Lab/prox-web-client/wiki/Verkn%C3%BCpfung-von-Projekten-und-Modulen)  
 
 **US-8: Betreuer-Attribut visualisieren (Textfeld)**
+Das Betreuer Attribut sollte in der Projekt-Detailansicht visualisiert werden.
+
+Ergebnis: [Betreuer-Attribut visualisieren](https://github.com/Archi-Lab/prox-web-client/wiki/Betreuer-und-Ersteller)  
 
 
 **US-1: Angular-Routen mit Keycloak absichern**   
