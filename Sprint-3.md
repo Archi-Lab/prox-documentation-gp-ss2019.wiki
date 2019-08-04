@@ -9,10 +9,10 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 **1. Konzept für Dokumentationsstruktur**  
 Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekte, die an Prox beteiligt sind und dabei die folgenden Fragen zu beantworten:
 
-- Lösung für Beschreibung des Projektziels und -kontexts (nur für das aktuelle Projekt)
-- Lösung für übergreifende Architekturentscheidungen (alle Repos betreffend)
-- Konzept für Service-spezifische Designentscheidungen
-- Lösung: wie ergibt sich ein benotbares Artefakt für das GP daraus?
+- Issue: [Lösung für Beschreibung des Projektziels und -kontexts (nur für das aktuelle Projekt)](https://github.com/archi-lab/prox-backlog/issues/10)
+- Issue: [Lösung für übergreifende Architekturentscheidungen (alle Repos betreffend)](https://github.com/archi-lab/prox-backlog/issues/9)
+- Issue: [Konzept für Service-spezifische Designentscheidungen](https://github.com/archi-lab/prox-backlog/issues/13)
+- Issue: [Lösung: wie ergibt sich ein benotbares Artefakt für das GP daraus?](https://github.com/archi-lab/prox-backlog/issues/11)
 
 Ergebnis: [Prox Wiki Konzept](https://github.com/Archi-Lab/prox-documentation/wiki/Wiki-Konzept)
 
