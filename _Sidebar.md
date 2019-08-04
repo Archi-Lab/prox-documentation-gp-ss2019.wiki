@@ -1,6 +1,6 @@
 # Menu
 1. [Home](Home)
-2. [Ausgangssituation](Ausgangssituation)
+2. [Architekturlandschaft](Architekturlandschaft)
 3. [Zielsetzung](Zielsetzung)
 4. [Vorgehen](Vorgehen)
 5. Umsetzung
