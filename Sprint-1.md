@@ -64,7 +64,7 @@ Die Zustände, welche ein Projekt annehmen kann, mussten umbenannt werden.
 Ergebnis: [Umbenannte Projektstatus](https://github.com/Archi-Lab/prox-web-client/wiki/Sonstige-Aufgaben)
 
 **US-1: Filterung nach "Ersteller" in der Projektansicht**
-In der Projektansicht sollte ein zusätzlicher Filter implementiert werden, welcher die Projekte nach Ersteller filtert.
+In der Projektansicht sollte ein zusätzlicher Filter implementiert werden, welcher die Projekte nach Ersteller filtert. Später wurde dieser Filter abgeändert, sodass dieser den Betreuer filtert und nicht den Ersteller.
 
 Ergebnis: [Filterung nach Ersteller](https://github.com/Archi-Lab/prox-web-client/wiki/Betreuer-und-Ersteller)
 
