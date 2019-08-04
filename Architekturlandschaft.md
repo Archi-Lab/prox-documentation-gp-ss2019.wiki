@@ -1,6 +1,6 @@
 # Architekturlandschaft
 
-Die Architekturlandschaft, durch welche sich das Projekt Prox abbilden lässt und mit welcher während des Projekts gearbeitet wurden, lässt sich durch folgende Grafik zusammenfassen:
+Die Architekturlandschaft, durch welche sich das Projekt Prox abbilden lässt und mit welcher während des Projekts gearbeitet wurde, lässt sich durch folgende Grafik zusammenfassen:
 
 ![Architekturlandschaft](images/Architektur_Prox.png)
 
@@ -8,7 +8,7 @@ Die Architekturlandschaft, durch welche sich das Projekt Prox abbilden lässt un
 
 ### Web Client
 
-Technilogien / Frameworks
+Technologien / Frameworks
 - Typescript
 - Angular
 - HTML / CSS
@@ -25,7 +25,7 @@ Verantwortlichkeiten
 
 ### Module Service
 
-Technilogien / Frameworks
+Technologien / Frameworks
 - Java
 - Spring Boot
 	- Data JPA
@@ -39,7 +39,7 @@ Verantwortlichkeiten
 
 ### Projekt Service
 
-Technilogien / Frameworks
+Technologien / Frameworks
 - Java
 - Spring Boot
 	- Data JPA
