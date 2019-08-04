@@ -32,23 +32,25 @@ Ergebnis: [Studiengänge im Projekt-Service](https://github.com/Archi-Lab/prox-p
 
 In der Projekt Klasse soll das String-Attribut "Betreuer" hinzugefügt werden. Es wird nicht von diesem Service gesetzt.
 
-Ergebnis: Attribut hinzugefügt. 
+Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
 
 **US-8: Betreuer-Attribut im Projekt in API / Client anbinden**
 
 Die Projekt Daten können ausgelesen werden, und in diesen ist das entsprechende Attribut vorhanden. Dieser Taks ist teil von "US-8: Betreuer-Attribut visualisieren (Textfeld)" vom Web-Client.
 
 **US-8: Attribut "betreuer" auf "supervisor" umbenennen**  
- 
+
 Um die Datenbankmigration zu testen, sollte mit einem Update der Datenbank das Attribut "betreuer" auf "supervisor" umbenannt werden.
 
-Ergebnis: Attribut wurde umbenannt.
+Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
 
 ## Module Service
 
 **US-9: im Module Service Verknüpfung Modul - Studiengang herstellen**
 
 Im Service soll in der Klasse StudyCourse eine 1..n Beziehung zu Modulen erstellt werden. Diese soll nicht in der Modulklasse existieren.
+
+Ergebnis:  [Ressourcen](https://github.com/Archi-Lab/prox-module-service/wiki/Ressourcen)
 
 ## Web Client
 **US-7: Mülltonnen-Icon statt "-"**
