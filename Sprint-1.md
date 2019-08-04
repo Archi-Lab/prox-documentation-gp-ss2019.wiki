@@ -45,7 +45,7 @@ Ergebnis: [Import der Moduldaten](https://github.com/Archi-Lab/prox-project-serv
 
 Es soll eine 1..n Beziehung zwischen Projekten und Modulen erstellt werden. Diese Verbindung soll nur in der Projekt-Klasse existieren. Sie soll aufzeigen, auf welche Module sich ein Projekt bezieht.
 
-Ergebnis: [Verknüpfen Projekt mit Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
+Ergebnis: [Verknüpfen von Projekten mit Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
 
 **Filtermöglichkeit nach Ersteller implementieren (Backend)**
 
