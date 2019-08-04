@@ -62,7 +62,8 @@ Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Clien
   --th-purple: #b62584;
 }
 ```
-Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io)
+Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io) 
+
 Ergebnis: [Landing Page](https://github.com/Archi-Lab/prox-web-client/wiki/Sonstige-Aufgaben)
 
 **10. Impressum**   
