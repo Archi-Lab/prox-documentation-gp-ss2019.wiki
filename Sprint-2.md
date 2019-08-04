@@ -7,6 +7,7 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 ## Prox Backlog
 
 **US-8: DB-Migrationsstrategie ausarbeiten**   
+
 Um Datenbankänderungen zu Versionieren und in die Live Version von Prox einspielen zu können, sollte eine Datenbank Migrationsstrategie entwickelt werden. 
 
 Ergebnis: [Datenbank Migration](https://github.com/Archi-Lab/prox-documentation/wiki/Datenbank-Migration)   
@@ -16,24 +17,29 @@ Ergebnis: [Datenbank Migration](https://github.com/Archi-Lab/prox-documentation/
 ## Projekt Service
 
 **US-9: Importieren von Modulen so anpassen, dass Studiengang mit importiert wird**
+
 Die Importfunktion für das Importieren der Moduldaten soll um den Import von Studiengängen erweitert werden. Dabei sollen alle Studiengänge importiert werden, und diesen die zugehörigen Moduldaten hinzugefügt werden, und dies abgespeichert werden.
 
 Ergebnis: [Import Studiengänge mitsamt Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)  
 
 **US-9: Im Project Service Verknüpfung Modul - Studiengang herstellen**
+
 In der StudyCourse Klasse soll eine 1..n Beziehung zu den Modulen erstellt werden.
 
 Ergebnis: [Studiengänge im Projekt-Service](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)  
 
 **US-8: Attribut zu Projekt hinzufügen, z.B. "Betreuer"**
+
 In der Projekt Klasse soll das String-Attribut "Betreuer" hinzugefügt werden. Es wird nicht von diesem Service gesetzt.
 
 Ergebnis: Attribut hinzugefügt. 
 
 **US-8: Betreuer-Attribut im Projekt in API / Client anbinden**
+
 Die Projekt Daten können ausgelesen werden, und in diesen ist das entsprechende Attribut vorhanden. Dieser Taks ist teil von "US-8: Betreuer-Attribut visualisieren (Textfeld)" vom Web-Client.
 
-**US-8: Attribut "betreuer" auf "supervisor" umbenennen**   
+**US-8: Attribut "betreuer" auf "supervisor" umbenennen**  
+ 
 Um die Datenbankmigration zu testen, sollte mit einem Update der Datenbank das Attribut "betreuer" auf "supervisor" umbenannt werden.
 
 Ergebnis: Attribut wurde umbenannt.
@@ -41,33 +47,39 @@ Ergebnis: Attribut wurde umbenannt.
 ## Module Service
 
 **US-9: im Module Service Verknüpfung Modul - Studiengang herstellen**
+
 Im Service soll in der Klasse StudyCourse eine 1..n Beziehung zu Modulen erstellt werden. Diese soll nicht in der Modulklasse existieren.
 
 ## Web Client
 **US-7: Mülltonnen-Icon statt "-"**
+
 Es sollte das Icon geändert werden, welches dafür genutzt wird, ein Projekt zu löschen.
 
 Ergebnis: Icon geändert.
 
 **US-7: Edit-Icon, das auf die Bearbeiten-Sicht umschaltet**
 **US-7: Projekt-Hinzufügen-Komponenten kann Editieren & Speichern**
+
 Projekt-Hinzufügen-Komponenten soll ab sofort auch editieren können. Ein Edit-Icon in der Projektübersicht soll einen Editiermodus einleiten.
 
 Ergebnis: [Verwalten von Projekten](https://github.com/Archi-Lab/prox-web-client/wiki/Verwalten-von-Projekten)  
 
 **US-9: Visualisierungskonzept für Modulauswahl mit eindeutigem Studiengang**
 **US-9: Implementieren der Modulauswahl mit eindeutigem Studiengang**
+
 Zuerst sollte ein neues Visualisierungskonzept für die Modulauswahl erarbeitet werden. Anschließend musste dieses implementiert werden.
 
 Ergebnis: [Visualisierungskonzept für Modulauswahl](https://github.com/Archi-Lab/prox-web-client/wiki/Verkn%C3%BCpfung-von-Projekten-und-Modulen)  
 
 **US-8: Betreuer-Attribut visualisieren (Textfeld)**
+
 Das Betreuer Attribut sollte in der Projekt-Detailansicht visualisiert werden.
 
 Ergebnis: [Betreuer-Attribut visualisieren](https://github.com/Archi-Lab/prox-web-client/wiki/Betreuer-und-Ersteller)  
 
 
 **US-1: Angular-Routen mit Keycloak absichern**   
+
 Der Benutzer soll nur Seiten aufuren können, für die er auch die erforderliche Berechtigung hat. Dazu sollte Keycloak in den Web Client integriert werden.   
 
 Ergebnis: Keycloak-Angular in das Frontend eingebaut und Routen können mittels AppAuthGuard gesichert werden [Keycloak im Web Client](https://github.com/Archi-Lab/prox-web-client/wiki/Keycloak).  
@@ -75,6 +87,7 @@ Ergebnis: Keycloak-Angular in das Frontend eingebaut und Routen können mittels 
 **US-1: Anmeldeseite für Webclient im Keycloak konfigurien**   
 **US-1: Logout-Komponente eingebettet in Side-Nav**   
 **US-1: Rolleninfo in Side-Nav**   
+
 In diesen Aufgaben ging es darum, dem Benutzer die Möglichkeit zu geben, sich gezielt An- und Abmelden zu können und Informationen über den aktuellen Benutzer anzuzeigen.    
 Die Anmelde-Seite musste nicht extra eingerichtet werden, da diese schon Standardmäßig von Keycloak bereitgestellt wird. Für die Anzeige des Login/Logout Buttons und des Benutzernamens wurde die eine _user_ Komponente im Web Client Projekt angelegt. Diese wird immer links im Menü angezeigt.   
 
