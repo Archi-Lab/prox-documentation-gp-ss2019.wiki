@@ -22,6 +22,8 @@ Ergebnis: Rolle Dozent wurde angelegt. [Anleitung - Benutzer anlegen](https://gi
 Die REST Endpunkte sollen gesichert werden durch Spring Security und Keycloack.
 Jeder darf alle Daten anfragen. Das Bearbeiten, Löschen, Erstellen ist nur denen erlaubt, welche die Rolle "Dozent" besitzen im project-service. Im modul-service darf nur gelesen werden, und niemand darf Bearbeitungen durchführen.  Nur die Ressourcen Endpunkte sind aufrufbar, alle anderen Endpunkte sind für alle blockiert.
 
+Ergebnis:  [Gesicherte Routen](https://github.com/Archi-Lab/prox-project-service/wiki/Berchtigungen)
+
 **US-2: Zeitstempel-Attribute "erstellt", "geändert am" sowie "Ersteller" im Backend**
 
 Im project-service sollen für Projekte die Zeitstempel-Attribute "erstellt" und "geändert am", sowie  das String-Attribut "Ersteller" für den Namen des Erstellers hinzugefügt werden.
@@ -29,21 +31,31 @@ Das Attribut "erstellt" soll bei der Erstellung eines Projektes automatisch gef�
 Das Attribut "geändert am" soll bei der Bearbeitung eines Projektes automatisch gefüllt werden.
 Das Attribut "Ersteller" ist Teil des Datensatzes, welches vom Front End an den Service gesendet wird.
 
+Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
+
 **US-2: Attribute "verfügbar, laufend, abgeschlossen" in PP, BA, MA-Projekten (Backend)**
 
 Ein Projekt soll die Status  "verfügbar, laufend, abgeschlossen" haben können. Hierzu soll ein Projekt ein Status Attribut haben. Dieses Attribut soll die aufgelisteten Werte einnehmen können. Hierzu soll ein enum verwendet werden. Der Wert wird nicht vom diesem Service gesetzt, sondern ist Teil des Erstellens / Updates eines Projektes.
+
+Ergebnis: [Umbenannte Attribute](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
 
 **US-2: Gefiltertes Importieren Moduldaten aus Module-MS**
 
 Der project-service soll Moduldaten vom modul-service importieren und bei sich abspeichern. Dabei sollen nur die benötigten Module für BA MA PP Module importiert werden. Hierfür wird vom modul-service eine Filterfunktion angeboten, die genutzt werden soll.
 
+Ergebnis: [Import der Moduldaten](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
+
 **US-2: Verknüpfung Projekt <=> 1 .. n Module**
 
 Es soll eine 1..n Beziehung zwischen Projekten und Modulen erstellt werden. Diese Verbindung soll nur in der Projekt-Klasse existieren. Sie soll aufzeigen, auf welche Module sich ein Projekt bezieht.
 
+Ergebnis: [Verknüpfen von Projekten mit Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
+
 **Filtermöglichkeit nach Ersteller implementieren (Backend)**
 
 Der project-service soll eine Funktion anbieten, mit der es möglich ist, alle Projekte bezogen auf den Namen des Erstellers zu filtern. Dabei sollen alle Projekte zurück gegeben werden, in denen der gesuchte String im Ersteller Namen "enthalten" ist.
+
+Ergebnis:  [Filterfunktionen](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen#Project) 
 
 ## Module Service
 
@@ -51,14 +63,31 @@ Der project-service soll eine Funktion anbieten, mit der es möglich ist, alle P
 
 Der Service soll eine Funktion anbieten, mit der alle Module bezogen auf deren Namen gefiltert wernde können. Der gesuchte Name soll im Modulnamen enthalten sein, und die Suche soll Case insensitive sein.
 
+Ergebnis:  [Filterfunktionen](https://github.com/Archi-Lab/prox-module-service/wiki/Ressourcen) 
+
 ## Web Client
 
 **US-2: Frontend: Beim Anlegen eines Projekts muss mindestens 1 Modul ausgewählt werden**
 
+Im Frontend soll es nun möglich sein, einem Projekt Module zuzuordnen. Das Frontend soll dabei sicherstellen, dass der Nutzer mindestens ein Modul auswählt.
+
+Ergebnis: [Verknüpfung Projekte und Module](https://github.com/Archi-Lab/prox-web-client/wiki/Verkn%C3%BCpfung-von-Projekten-und-Modulen)
+
 **US-2: Attribute "verfügbar, laufend, abgeschlossen" in PP, BA, MA-Projekten (Frontend)**
+
+Die Zustände, welche ein Projekt annehmen kann, mussten umbenannt werden.
+
+Ergebnis: [Umbenannte Projektstatus](https://github.com/Archi-Lab/prox-web-client/wiki/Sonstige-Aufgaben)
 
 **US-1: Filterung nach "Ersteller" in der Projektansicht**
 
+In der Projektansicht sollte ein zusätzlicher Filter implementiert werden, welcher die Projekte nach Ersteller filtert. Später wurde dieser Filter abgeändert, sodass dieser den Betreuer filtert und nicht den Ersteller.
+
+Ergebnis: [Filterung nach Ersteller](https://github.com/Archi-Lab/prox-web-client/wiki/Betreuer-und-Ersteller)
+
 **US-3: Löschen von Projekten im Frontend**
 
+Projekte sollen nun aus der Projektübersicht heraus löschbar sein.
+
+Ergebnis: [Verwalten von Projekten](https://github.com/Archi-Lab/prox-web-client/wiki/Verwalten-von-Projekten)
 
