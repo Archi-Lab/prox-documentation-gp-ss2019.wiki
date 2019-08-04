@@ -37,7 +37,7 @@ Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 Um z. B. bei Systemausfällen vor Datenverlust geschützt zu sein, sollten Möglichkeiten untersucht werden, ein manuelles Backup der Datenbanken durchzuführen.   
 Dazu wurden verschiedene Methoden untersucht und auf die Anwendbarkeit für Prox hin bewertet.   
 
-- Issue: [Manuelle Möglichkeit des Datenexports / Datenwiederherstellung](https://github.com/archi-lab/prox-backlog/issues/15)
+- Issue: [Manuelle Möglichkeit des Datenexports / Datenwiederherstellung](https://github.com/archi-lab/prox-project-service/issues/15)
 
 Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documentation/wiki/Manuelles-Datenbank-Backup)   
 
