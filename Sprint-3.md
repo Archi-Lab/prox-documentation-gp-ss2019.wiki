@@ -18,11 +18,16 @@ Ergebnis: [Prox Wiki Konzept](https://github.com/Archi-Lab/prox-documentation/wi
 
 **2. Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?**   
 Um eine Übersicht zu schaffen, welche Informatik Professoren ihre angebotenen Projekte pflegen und damit erste Projekte für Prox zu ermitteln, sollten die Webseiten aller Informatik-Professoren nach angebotenen Projekten durchsucht werden.   
-      
+     
+- Issue: [Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?](https://github.com/archi-lab/prox-backlog/issues/5)
+
 Ergebnis: [Wer bietet Projekte an](https://github.com/Archi-Lab/prox-documentation-gp-ss2019/wiki/Angebotene-Projekte)
 
 **3. Einpflegen PP, BA, MA Bente und Westenberger**   
 Nachdem die Webseiten aller Informatik-Professoren durchsucht wurden, sollten die Projekte der Professoren Bente und Westenberger in Prox eingetragen werden.  
+
+- Issue: [Einpflegen Daten Westenberger](https://github.com/archi-lab/prox-backlog/issues/4)
+- Issue: [Einpflegen PP, BA, MA Bente](https://github.com/archi-lab/prox-backlog/issues/3)
 
 Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 
@@ -32,11 +37,15 @@ Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 Um z. B. bei Systemausfällen vor Datenverlust geschützt zu sein, sollten Möglichkeiten untersucht werden, ein manuelles Backup der Datenbanken durchzuführen.   
 Dazu wurden verschiedene Methoden untersucht und auf die Anwendbarkeit für Prox hin bewertet.   
 
+- Issue: [Manuelle Möglichkeit des Datenexports / Datenwiederherstellung](https://github.com/archi-lab/prox-backlog/issues/15)
+
 Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documentation/wiki/Manuelles-Datenbank-Backup)   
 
 **5. Import der Module aus Module-Service an neue HOPS-API anpassen**   
 
 Der Service soll, bezogen auf die Änderungen im Modul-service, den Import der Daten vom Modul-service anpassen.
+
+- Issue: [Import der Module aus Module-Service an neue HOPS-API anpassen](https://github.com/archi-lab/prox-backlog/issues/16)
 
 Ergebnis: [Angepasster Import](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
 
@@ -47,11 +56,12 @@ Ergebnis: [Angepasster Import](https://github.com/Archi-Lab/prox-project-service
 Die alte HOPS API wurde abgeschaltet. Die neue API bietet einen direkten Zugriff auf die Tabellen des HOPS. Es sollen die Daten des HOPS analysiert werden, und nur die korrekten Daten importiert werden. Dies beinhaltet auch eine Filterung der Daten, und das Aussortieren alter Daten und nicht benötigter Daten. Es sollen alle Studiengänge importiert werden, sowie alle Module mit einer Beziehung zu einem Studiengang. Weiterhin sollen dabei die Attribute "Name" und "Akademischer Grad" für Studiengänge importiert werden, sowie "Name" und "Bezeichnung" für Module importiert werden. 
 Zusätzlich soll auch die HOPS internen IDs und Zeitstempel mit importiert werden, um damit eine klare Verlinkung zwischen dern Service Daten und den HOPS Daten herzustellen. Diese Daten sind für die Öffentlichkeit nicht sichtbar.
 
+- Issue: [Import von HOPS an das neue API anpassen](https://github.com/archi-lab/prox-backlog/issues/3)
+
 ## Web Client
 
-**7. ProX als Name auf der Webseite einbauen**   
-**8. Beschaffen des ProX-Icon**   
-**9. TH Köln Branding hinzufügen**   
+**7. Produktreifes Branding als TH-Köln-Tool**  
+ 
 In diesen Aufgaben sollte der Style der Webseite angepasst werden. Dazu musste zuerst an allen Stellen der Titel 'Projekt und Themenbörse' durch Prox ersetzt werden. Anschließend wurde bei der Gruppe des GP-WS18/19 das Prox Icon angefragt und die Farben der Webseite entsprechend den Farben des Corporate Designs der TH Köln festgelegt.  
 Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Client global definiert:   
 
@@ -62,6 +72,11 @@ Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Clien
   --th-purple: #b62584;
 }
 ```
+
+- Issue: [ProX als Name auf der Webseite einbauen](https://github.com/archi-lab/prox-web-client/issues/16)
+- Issue: [Beschaffen des ProX-Icon](https://github.com/archi-lab/prox-web-client/issues/17)
+- Issue: [TH Köln Branding hinzufügen](https://github.com/archi-lab/prox-web-client/issues/15)
+
 Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io) 
 
 Ergebnis: [Landing Page](https://github.com/Archi-Lab/prox-web-client/wiki/Startseite)
