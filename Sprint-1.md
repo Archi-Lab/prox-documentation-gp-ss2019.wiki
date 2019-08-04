@@ -54,11 +54,22 @@ Der Service soll eine Funktion anbieten, mit der alle Module bezogen auf deren N
 ## Web Client
 
 **US-2: Frontend: Beim Anlegen eines Projekts muss mindestens 1 Modul ausgewählt werden**
+Im Frontend soll es nun möglich sein, einem Projekt Module zuzuordnen. Das Frontend soll dabei sicherstellen, dass der Nutzer mindestens ein Modul auswählt.
+
+Ergebnis: [Verknüpfung Projekte und Module](https://github.com/Archi-Lab/prox-web-client/wiki/Verkn%C3%BCpfung-von-Projekten-und-Modulen)
 
 **US-2: Attribute "verfügbar, laufend, abgeschlossen" in PP, BA, MA-Projekten (Frontend)**
+Die Zustände, welche ein Projekt annehmen kann, mussten umbenannt werden.
+
+Ergebnis: [Umbenannte Projektstatus](https://github.com/Archi-Lab/prox-web-client/wiki/Sonstige-Aufgaben)
 
 **US-1: Filterung nach "Ersteller" in der Projektansicht**
+In der Projektansicht sollte ein zusätzlicher Filter implementiert werden, welcher die Projekte nach Ersteller filtert.
+
+Ergebnis: [Filterung nach Ersteller](https://github.com/Archi-Lab/prox-web-client/wiki/Betreuer-und-Ersteller)
 
 **US-3: Löschen von Projekten im Frontend**
+Projekte sollen nun aus der Projektübersicht heraus löschbar sein.
 
+Ergebnis: [Verwalten von Projekten](https://github.com/Archi-Lab/prox-web-client/wiki/Verwalten-von-Projekten)
 
