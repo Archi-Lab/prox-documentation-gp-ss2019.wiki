@@ -10,6 +10,5 @@
     1. [Sprint 1](Sprint-1)
     2. [Sprint 2](Sprint-2)
     3. [Sprint 3](Sprint-3)
-7. [Design Entscheidungen](Design_entscheidungen)
 8. [Services und Respositories](Services_und_Respositories)
 9. [Fazit](Fazit)
