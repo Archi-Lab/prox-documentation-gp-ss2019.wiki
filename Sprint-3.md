@@ -36,7 +36,9 @@ Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documen
 
 **5. Import der Module aus Module-Service an neue HOPS-API anpassen**   
 
-Der Service soll, bezogen auf die Änderungen im modul-service, den Import der daten vom modul-service anpassen.
+Der Service soll, bezogen auf die Änderungen im Modul-service, den Import der Daten vom Modul-service anpassen.
+
+Ergebnis: [Angepasster Import](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
 
 ## Module Service
 
@@ -61,6 +63,7 @@ Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Clien
 }
 ```
 Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io)
+Ergebnis: [Landing Page](https://github.com/Archi-Lab/prox-web-client/wiki/Sonstige-Aufgaben)
 
 **10. Impressum**   
 **11. Datenschutzerklärung**   
