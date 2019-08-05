@@ -4,11 +4,11 @@
 3. [Zielsetzung](Zielsetzung)
 4. [Vorgehen](Vorgehen)
 5. Umsetzung
-    1. [Verknüpfung Projekte mit Modulen](Verknüpfung-Projekte-mit-Modulen)
     2. [Angebotene Projekte](Angebotene-Projekte)
 6. Sprints
     1. [Sprint 1](Sprint-1)
     2. [Sprint 2](Sprint-2)
     3. [Sprint 3](Sprint-3)
-8. [Services und Respositories](Services_und_Respositories)
+8. [Services und Repositories](Services_und_Respositories)
 9. [Fazit](Fazit)
+
