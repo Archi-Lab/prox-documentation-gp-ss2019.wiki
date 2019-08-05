@@ -32,7 +32,7 @@ Ergebnis: [Studiengänge im Projekt-Service](https://github.com/Archi-Lab/prox-p
 
 In der Projekt Klasse soll das String-Attribut "Betreuer" hinzugefügt werden. Es wird nicht von diesem Service gesetzt.
 
-Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
+Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019#issue-10)
 
 **US-8: Betreuer-Attribut im Projekt in API / Client anbinden**
 
@@ -42,7 +42,7 @@ Die Projekt Daten können ausgelesen werden, und in diesen ist das entsprechende
 
 Um die Datenbankmigration zu testen, sollte mit einem Update der Datenbank das Attribut "betreuer" auf "supervisor" umbenannt werden.
 
-Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
+Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019#issue-11)
 
 ## Module Service
 

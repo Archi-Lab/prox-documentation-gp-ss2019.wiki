@@ -56,12 +56,12 @@ Ergebnis: [Angepasster Import](https://github.com/Archi-Lab/prox-project-service
 Die alte HOPS API wurde abgeschaltet. Die neue API bietet einen direkten Zugriff auf die Tabellen des HOPS. Es sollen die Daten des HOPS analysiert werden, und nur die korrekten Daten importiert werden. Dies beinhaltet auch eine Filterung der Daten, und das Aussortieren alter Daten und nicht benötigter Daten. Es sollen alle Studiengänge importiert werden, sowie alle Module mit einer Beziehung zu einem Studiengang. Weiterhin sollen dabei die Attribute "Name" und "Akademischer Grad" für Studiengänge importiert werden, sowie "Name" und "Bezeichnung" für Module importiert werden. 
 Zusätzlich soll auch die HOPS internen IDs und Zeitstempel mit importiert werden, um damit eine klare Verlinkung zwischen dern Service Daten und den HOPS Daten herzustellen. Diese Daten sind für die Öffentlichkeit nicht sichtbar.
 
-- Issue: [Import von HOPS an das neue API anpassen](https://github.com/archi-lab/prox-module-service/issues/3)
+- Issue: [Import von HOPS an das neue API anpassen](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019#issue-16)
 
 ## Web Client
 
 **7. Produktreifes Branding als TH-Köln-Tool - Design**  
- 
+
 In diesen Aufgaben sollte der Style der Webseite angepasst werden. Dazu musste zuerst an allen Stellen der Titel 'Projekt und Themenbörse' durch Prox ersetzt werden. Anschließend wurde bei der Gruppe des GP-WS18/19 das Prox Icon angefragt und die Farben der Webseite entsprechend den Farben des Corporate Designs der TH Köln festgelegt.  
 Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Client global definiert:   
 
