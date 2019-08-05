@@ -22,7 +22,7 @@ Ergebnis: Rolle Dozent wurde angelegt. [Anleitung - Benutzer anlegen](https://gi
 Die REST Endpunkte sollen gesichert werden durch Spring Security und Keycloack.
 Jeder darf alle Daten anfragen. Das Bearbeiten, Löschen, Erstellen ist nur denen erlaubt, welche die Rolle "Dozent" besitzen im project-service. Im modul-service darf nur gelesen werden, und niemand darf Bearbeitungen durchführen.  Nur die Ressourcen Endpunkte sind aufrufbar, alle anderen Endpunkte sind für alle blockiert.
 
-Ergebnis:  [Gesicherte Routen](https://github.com/Archi-Lab/prox-project-service/wiki/Berchtigungen)
+Ergebnis:  [Gesicherte Routen](https://github.com/Archi-Lab/prox-project-service/wiki/Berechtigungen)
 
 **US-2: Zeitstempel-Attribute "erstellt", "geändert am" sowie "Ersteller" im Backend**
 
@@ -31,7 +31,7 @@ Das Attribut "erstellt" soll bei der Erstellung eines Projektes automatisch gef�
 Das Attribut "geändert am" soll bei der Bearbeitung eines Projektes automatisch gefüllt werden.
 Das Attribut "Ersteller" ist Teil des Datensatzes, welches vom Front End an den Service gesendet wird.
 
-Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Sonstige-Aufgaben)
+Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019#Issue #6)
 
 **US-2: Attribute "verfügbar, laufend, abgeschlossen" in PP, BA, MA-Projekten (Backend)**
 
