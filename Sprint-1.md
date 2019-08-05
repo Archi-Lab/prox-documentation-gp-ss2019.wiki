@@ -31,7 +31,7 @@ Das Attribut "erstellt" soll bei der Erstellung eines Projektes automatisch gef�
 Das Attribut "geändert am" soll bei der Bearbeitung eines Projektes automatisch gefüllt werden.
 Das Attribut "Ersteller" ist Teil des Datensatzes, welches vom Front End an den Service gesendet wird.
 
-Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019#Issue #6)
+Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019#issue-#6)
 
 **US-2: Attribute "verfügbar, laufend, abgeschlossen" in PP, BA, MA-Projekten (Backend)**
 
