@@ -4,7 +4,7 @@
 3. [Zielsetzung](Zielsetzung)
 4. [Vorgehen](Vorgehen)
 5. Umsetzung
-    2. [Angebotene Projekte](Angebotene-Projekte)
+   [Angebotene Projekte](Angebotene-Projekte)
 6. Sprints
     1. [Sprint 1](Sprint-1)
     2. [Sprint 2](Sprint-2)
