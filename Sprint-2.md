@@ -100,12 +100,16 @@ Ergebnis: [Visualisierungskonzept für Modulauswahl](https://github.com/Archi-La
 
 Das Betreuer Attribut sollte in der Projekt-Detailansicht visualisiert werden.
 
+- Issue: [Betreuer-Attribut visualisieren (Textfeld)](https://github.com/archi-lab/prox-web-client/issues/11)
+
 Ergebnis: [Betreuer-Attribut visualisieren](https://github.com/Archi-Lab/prox-web-client/wiki/Betreuer-und-Ersteller)  
 
 
 **US-1: Angular-Routen mit Keycloak absichern**   
 
 Der Benutzer soll nur Seiten aufuren können, für die er auch die erforderliche Berechtigung hat. Dazu sollte Keycloak in den Web Client integriert werden.   
+
+- Issue: [Angular-Routen mit Keycloak absichern](https://github.com/archi-lab/prox-web-client/issues/2)
 
 Ergebnis: Keycloak-Angular in das Frontend eingebaut und Routen können mittels AppAuthGuard gesichert werden [Keycloak im Web Client](https://github.com/Archi-Lab/prox-web-client/wiki/Keycloak).  
 
@@ -115,6 +119,10 @@ Ergebnis: Keycloak-Angular in das Frontend eingebaut und Routen können mittels 
 
 In diesen Aufgaben ging es darum, dem Benutzer die Möglichkeit zu geben, sich gezielt An- und Abmelden zu können und Informationen über den aktuellen Benutzer anzuzeigen.    
 Die Anmelde-Seite musste nicht extra eingerichtet werden, da diese schon Standardmäßig von Keycloak bereitgestellt wird. Für die Anzeige des Login/Logout Buttons und des Benutzernamens wurde die eine _user_ Komponente im Web Client Projekt angelegt. Diese wird immer links im Menü angezeigt.   
+
+- Issue: [Anmeldeseite für Webclient im Keycloak konfigurien](https://github.com/archi-lab/prox-web-client/issues/1)
+- Issue: [Logout-Komponente eingebettet in Side-Nav](https://github.com/archi-lab/prox-web-client/issues/4)
+- Issue: [Angular-Routen mit Keycloak absichern](https://github.com/archi-lab/prox-web-client/issues/2)
 
 Ergebnis: Login/Logout Button und Anzeige des Benutzernamens im linken Menü [Keycloak im Web Client](https://github.com/Archi-Lab/prox-web-client/wiki/Keycloak). 
 
