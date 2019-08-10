@@ -14,14 +14,14 @@ Aufgabe war die Entwicklung eines Konzeptes für die Dokumentation aller Projekt
 - Issue: [Konzept für Service-spezifische Designentscheidungen](https://github.com/archi-lab/prox-backlog/issues/13)
 - Issue: [Lösung: wie ergibt sich ein benotbares Artefakt für das GP daraus?](https://github.com/archi-lab/prox-backlog/issues/11)
 
-Ergebnis: [Prox Wiki Konzept](https://github.com/Archi-Lab/prox-documentation/wiki/Wiki-Konzept)
+- Ergebnis: [Prox Wiki Konzept](https://github.com/Archi-Lab/prox-documentation/wiki/Wiki-Konzept)
 
 **2. Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?**   
 Um eine Übersicht zu schaffen, welche Informatik Professoren ihre angebotenen Projekte pflegen und damit erste Projekte für Prox zu ermitteln, sollten die Webseiten aller Informatik-Professoren nach angebotenen Projekten durchsucht werden.   
      
 - Issue: [Systematische Suche über alle Homepages der Informatik-Profs: Wer bietet Abschlussarbeiten an?](https://github.com/archi-lab/prox-backlog/issues/5)
 
-Ergebnis: [Wer bietet Projekte an](https://github.com/Archi-Lab/prox-documentation-gp-ss2019/wiki/Angebotene-Projekte)
+- Ergebnis: [Wer bietet Projekte an](https://github.com/Archi-Lab/prox-documentation-gp-ss2019/wiki/Angebotene-Projekte)
 
 **3. Einpflegen PP, BA, MA Bente und Westenberger**   
 Nachdem die Webseiten aller Informatik-Professoren durchsucht wurden, sollten die Projekte der Professoren Bente und Westenberger in Prox eingetragen werden.  
@@ -29,7 +29,7 @@ Nachdem die Webseiten aller Informatik-Professoren durchsucht wurden, sollten di
 - Issue: [Einpflegen Daten Westenberger](https://github.com/archi-lab/prox-backlog/issues/4)
 - Issue: [Einpflegen PP, BA, MA Bente](https://github.com/archi-lab/prox-backlog/issues/3)
 
-Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
+- Ergebnis: Projekte wurden unter gpdevclient.archi-lab.io eingetragen.
 
 ## Projekt Service:
 
@@ -39,7 +39,7 @@ Dazu wurden verschiedene Methoden untersucht und auf die Anwendbarkeit für Prox
 
 - Issue: [Manuelle Möglichkeit des Datenexports / Datenwiederherstellung](https://github.com/archi-lab/prox-project-service/issues/15)
 
-Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documentation/wiki/Manuelles-Datenbank-Backup)   
+- Ergebnis: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documentation/wiki/Manuelles-Datenbank-Backup)   
 
 **5. Import der Module aus Module-Service an neue HOPS-API anpassen**   
 
@@ -47,7 +47,7 @@ Der Service soll, bezogen auf die Änderungen im Modul-service, den Import der D
 
 - Issue: [Import der Module aus Module-Service an neue HOPS-API anpassen](https://github.com/archi-lab/prox-project-service/issues/16)
 
-Ergebnis: [Angepasster Import](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
+- Ergebnis: [Angepasster Import](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
 
 ## Module Service
 
@@ -77,9 +77,9 @@ Zur einfacheren Verwendung wurden dazu die drei Farben der TH Köln im Web-Clien
 - Issue: [Beschaffen des ProX-Icon](https://github.com/archi-lab/prox-web-client/issues/17)
 - Issue: [TH Köln Branding hinzufügen](https://github.com/archi-lab/prox-web-client/issues/15)
 
-Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io) 
+- Ergebnis: Visuelle Anpassung der Webseite: [Prox](https://prox.archi-lab.io) 
 
-Ergebnis: [Landing Page](https://github.com/Archi-Lab/prox-web-client/wiki/Startseite)
+- Ergebnis: [Landing Page](https://github.com/Archi-Lab/prox-web-client/wiki/Startseite)
 
 **8. Produktreifes Branding als TH-Köln-Tool - Legal Issues**  
 
@@ -88,7 +88,7 @@ Ziel dieser Aufgaben war es Prox rechtlich abzusichern. Dazu mussten ein Impress
 - Issue: [Impressum](https://github.com/archi-lab/prox-web-client/issues/21)
 - Issue: [Datenschutzerklärung](https://github.com/archi-lab/prox-web-client/issues/22) 
 
-Ergebnis: Die Seiten [Kontakt](https://prox.archi-lab.io/contact), [Impressum](https://prox.archi-lab.io/impressum), [Datenschutzerklärung](https://prox.archi-lab.io/data-protection) und [Haftungsausschluss](https://prox.archi-lab.io/liability-notice) wurden erstellt und sind über den Footer von jeder Seite aus erreichbar.
+- Ergebnis: Die Seiten [Kontakt](https://prox.archi-lab.io/contact), [Impressum](https://prox.archi-lab.io/impressum), [Datenschutzerklärung](https://prox.archi-lab.io/data-protection) und [Haftungsausschluss](https://prox.archi-lab.io/liability-notice) wurden erstellt und sind über den Footer von jeder Seite aus erreichbar.
 
 
 **9. Landing Page für Studierende**    
@@ -97,7 +97,7 @@ Die Startseite sollte neu gestalltet werden, um die primären Nutzergruppen Doze
 - Issue: [Direkte Ansprache für die Studierenden, wie ein "los geht's" Link](https://github.com/archi-lab/prox-web-client/issues/18)
 - Issue: [Direkte Ansprache für die Dozenten, als "los geht's" Link](https://github.com/archi-lab/prox-web-client/issues/19) 
 
-Ergebnis: [Direkte Ansprache Dozent und Student](https://github.com/Archi-Lab/prox-web-client/wiki/Startseite)
+- Ergebnis: [Direkte Ansprache Dozent und Student](https://github.com/Archi-Lab/prox-web-client/wiki/Startseite)
 
 **10. Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen**
 
