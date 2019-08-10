@@ -10,9 +10,11 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 
 Um Datenbankänderungen zu Versionieren und in die Live Version von Prox einspielen zu können, sollte eine Datenbank Migrationsstrategie entwickelt werden. 
 
+- Issue: [DB-Migrationsstrategie ausarbeiten](https://github.com/archi-lab/prox-project-service/issues/9)
+
 Ergebnis: [Datenbank Migration](https://github.com/Archi-Lab/prox-documentation/wiki/Datenbank-Migration)   
 
- 
+
 
 ## Projekt Service
 
@@ -20,11 +22,15 @@ Ergebnis: [Datenbank Migration](https://github.com/Archi-Lab/prox-documentation/
 
 Die Importfunktion für das Importieren der Moduldaten soll um den Import von Studiengängen erweitert werden. Dabei sollen alle Studiengänge importiert werden, und diesen die zugehörigen Moduldaten hinzugefügt werden, und dies abgespeichert werden.
 
+- Issue: [Importieren von Modulen so anpassen, dass Studiengang mit importiert wird](https://github.com/archi-lab/prox-project-service/issues/14)
+
 Ergebnis: [Import Studiengänge mitsamt Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)  
 
 **US-9: Im Project Service Verknüpfung Modul - Studiengang herstellen**
 
 In der StudyCourse Klasse soll eine 1..n Beziehung zu den Modulen erstellt werden.
+
+- Issue: [Im Project Service Verknüpfung Modul - Studiengang herstellen](https://github.com/archi-lab/prox-project-service/issues/13)
 
 Ergebnis: [Studiengänge im Projekt-Service](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)  
 
@@ -32,15 +38,22 @@ Ergebnis: [Studiengänge im Projekt-Service](https://github.com/Archi-Lab/prox-p
 
 In der Projekt Klasse soll das String-Attribut "Betreuer" hinzugefügt werden. Es wird nicht von diesem Service gesetzt.
 
+- Issue: [Attribut zu Projekt hinzufügen, z.B. "Betreuer"](https://github.com/archi-lab/prox-project-service/issues/10)
+
 Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019#issue-10)
 
 **US-8: Betreuer-Attribut im Projekt in API / Client anbinden**
 
 Die Projekt Daten können ausgelesen werden, und in diesen ist das entsprechende Attribut vorhanden. Dieser Taks ist teil von "US-8: Betreuer-Attribut visualisieren (Textfeld)" vom Web-Client.
 
+- Issue: [Betreuer-Attribut im Projekt in API / Client anbinden](https://github.com/archi-lab/prox-project-service/issues/12)
+
+
 **US-8: Attribut "betreuer" auf "supervisor" umbenennen**  
 
 Um die Datenbankmigration zu testen, sollte mit einem Update der Datenbank das Attribut "betreuer" auf "supervisor" umbenannt werden.
+
+- Issue: [Attribut "betreuer" auf "supervisor" umbenennen](https://github.com/archi-lab/prox-project-service/issues/11)
 
 Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019#issue-11)
 
@@ -50,12 +63,16 @@ Ergebnis:  [Sonstige Aufgaben](https://github.com/Archi-Lab/prox-project-service
 
 Im Service soll in der Klasse StudyCourse eine 1..n Beziehung zu Modulen erstellt werden. Diese soll nicht in der Modulklasse existieren.
 
+- Issue: [im Module Service Verknüpfung Modul - Studiengang herstellen](https://github.com/archi-lab/prox-module-service/issues/2)
+
 Ergebnis:  [Ressourcen](https://github.com/Archi-Lab/prox-module-service/wiki/Ressourcen)
 
 ## Web Client
 **US-7: Mülltonnen-Icon statt "-"**
 
 Es sollte das Icon geändert werden, welches dafür genutzt wird, ein Projekt zu löschen.
+
+- Issue: [Mülltonnen-Icon statt "-"](https://github.com/archi-lab/prox-web-client/issues/12)
 
 Ergebnis: Icon geändert.
 
@@ -64,12 +81,18 @@ Ergebnis: Icon geändert.
 
 Projekt-Hinzufügen-Komponenten soll ab sofort auch editieren können. Ein Edit-Icon in der Projektübersicht soll einen Editiermodus einleiten.
 
+- Issue: [Edit-Icon, das auf die Bearbeiten-Sicht umschaltet](https://github.com/archi-lab/prox-web-client/issues/9)
+- Issue: [Projekt-Hinzufügen-Komponenten kann Editieren & Speichern](https://github.com/archi-lab/prox-web-client/issues/10)
+
 Ergebnis: [Verwalten von Projekten](https://github.com/Archi-Lab/prox-web-client/wiki/Verwalten-von-Projekten)  
 
 **US-9: Visualisierungskonzept für Modulauswahl mit eindeutigem Studiengang**
 **US-9: Implementieren der Modulauswahl mit eindeutigem Studiengang**
 
 Zuerst sollte ein neues Visualisierungskonzept für die Modulauswahl erarbeitet werden. Anschließend musste dieses implementiert werden.
+
+- Issue: [Visualisierungskonzept für Modulauswahl mit eindeutigem Studiengang](https://github.com/archi-lab/prox-web-client/issues/13)
+- Issue: [Implementieren der Modulauswahl mit eindeutigem Studiengang](https://github.com/archi-lab/prox-web-client/issues/14)
 
 Ergebnis: [Visualisierungskonzept für Modulauswahl](https://github.com/Archi-Lab/prox-web-client/wiki/Verkn%C3%BCpfung-von-Projekten-und-Modulen)  
 
