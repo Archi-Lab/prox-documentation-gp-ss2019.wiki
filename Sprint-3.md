@@ -103,7 +103,7 @@ Die Startseite sollte neu gestalltet werden, um die primären Nutzergruppen Doze
 
 - Issue: [Many-Many auf One-Many Beziehung für Studiengang zu Modul umstellen](https://github.com/archi-lab/prox-web-client/issues/20) 
 
-- Ergebnis: [Verknüpfen von Projekten mit Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
+- Ergebnis: [Verknüpfen von Projekten mit Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten#verkn%C3%BCpfung-projekt-mit-modulen)
 
 ## Service Discovery
 
