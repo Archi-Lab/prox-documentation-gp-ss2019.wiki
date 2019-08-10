@@ -122,7 +122,7 @@ Die Anmelde-Seite musste nicht extra eingerichtet werden, da diese schon Standar
 
 - Issue: [Anmeldeseite für Webclient im Keycloak konfigurien](https://github.com/archi-lab/prox-web-client/issues/1)
 - Issue: [Logout-Komponente eingebettet in Side-Nav](https://github.com/archi-lab/prox-web-client/issues/4)
-- Issue: [Angular-Routen mit Keycloak absichern](https://github.com/archi-lab/prox-web-client/issues/2)
+- Issue: [Rolleninfo in Side-Nav](https://github.com/archi-lab/prox-web-client/issues/3)
 
 Ergebnis: Login/Logout Button und Anzeige des Benutzernamens im linken Menü [Keycloak im Web Client](https://github.com/Archi-Lab/prox-web-client/wiki/Keycloak). 
 
